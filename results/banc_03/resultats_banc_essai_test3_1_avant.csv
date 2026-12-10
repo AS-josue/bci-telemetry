@@ -1,0 +1,8 @@
+,S2,Moyenne,Ecart vs Z0,Sujets > Z0
+Z0. Réf. A (fixe + ancrage),67.16,67.16,0.0,
+Z1. Glissant 30 + ancrage (=C),68.66,68.66,1.49,1.0
+"Z2. Glissant 30, SANS label",65.67,65.67,-1.49,0.0
+"Z3. Glissant 10, SANS label",62.69,62.69,-4.48,0.0
+"Z4. Glissant 20, SANS label",64.18,64.18,-2.99,0.0
+"Z5. Glissant 60, SANS label",66.42,66.42,-0.75,0.0
+"Z6. Cumulatif, SANS label",65.67,65.67,-1.49,0.0

@@ -1,0 +1,10 @@
+,S2,Moyenne,Ecart vs A,Sujets > A
+A. Référence (fixe + ancrage x1),67.16,67.16,0.0,
+B. Sans aucun label (fixe),67.16,67.16,0.0,0.0
+C. Glissant + ancrage x1,68.66,68.66,1.49,1.0
+D. Fixe + ancrage x5,63.43,63.43,-3.73,0.0
+E. Fixe + ancrage x15,61.94,61.94,-5.22,0.0
+F. Glissant + ancrage x5,66.42,66.42,-0.75,0.0
+G. Frein fort (C=0.1),61.19,61.19,-5.97,0.0
+H. Frein faible (C=10),64.18,64.18,-2.99,0.0
+I. LDA au lieu de LR,64.18,64.18,-2.99,0.0

@@ -1,0 +1,5 @@
+,S2,Moyenne,Ecart vs A,Sujets > A
+A. 8 à 32 Hz (actuel),62.69,62.69,0.0,
+B. Mu seul (8 à 13 Hz),59.7,59.7,-2.99,0.0
+C. Bêta seul (13 à 30 Hz),65.67,65.67,2.99,1.0
+D. Banc de 3 bandes (8-13 | 13-20 | 20-30),63.43,63.43,0.75,1.0

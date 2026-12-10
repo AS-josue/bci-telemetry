@@ -1,0 +1,10 @@
+,S2,Moyenne
+1. Brut,55.22,55.22
+2. Brut + ancrage,59.7,59.7
+3. Recentrage fixe (0 label),62.69,62.69
+4. Recentrage fixe + ancrage,58.96,58.96
+5. Recentrage glissant + ancrage,58.21,58.21
+6. Non causal (triche),61.94,61.94
+"7. Fixe + ancrage, TS+LR",67.16,67.16
+8a. Plafond Mardi->Mardi (MDM),50.0,50.0
+8b. Plafond Mardi->Mardi (TS+LR),62.46,62.46

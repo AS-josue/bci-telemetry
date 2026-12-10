@@ -10,3 +10,6 @@ mne_data/
 __pycache__/
 *.pyc
 .ipynb_checkpoints/
+
+# Pilotage IA local (non publie sur GitHub)
+.ai/

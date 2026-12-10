@@ -17,7 +17,7 @@ def main():
     # ---------------------------------------------------------
     print("\n--- PHASE 1 : Chargement des données ---")
     # On récupère les 4 variables (S1=Lundi, S2=Mardi) pour le sujet
-    X_s1, y_s1, X_s2, y_s2 = load_and_prepare_data(subject=1) # type: ignore
+    X_s1, y_s1, X_s2, y_s2 = load_and_prepare_data(subject=2) # type: ignore
 
     """
     print(f"Dimensions brutes S1 (Lundi) : {X_s1.shape}")
@@ -116,6 +116,10 @@ def main():
     
     print(f"-> Un comité de {k_experts} experts a été verrouillé.")
     print(f"-> Le leader du comité est le Setup #{top_indices[0]} (Distance: {top_distances[0]:.4f})")
+
+    niveaux_elus = [0.0 if i == 0 else pas_derive * ((i - 1) // directions_par_palier + 1) for i in top_indices]
+    print("Indices élus :", top_indices)
+    print("Niveaux de dérive des élus :", [round(n, 3) for n in niveaux_elus])
 
     # 6. Inférence Finale (Sagesse de la Foule)
     print("\n--- PHASE 6 : Décodage de la Course par Vote Majoritaire ---")

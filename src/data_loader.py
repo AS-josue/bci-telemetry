@@ -9,7 +9,7 @@ import warnings
 warnings.filterwarnings("ignore", category=DeprecationWarning)
 warnings.filterwarnings("ignore", category=FutureWarning)
 
-def load_and_prepare_data(subject: int = 1):
+def load_and_prepare_data(subject: int = 1) -> tuple[np.ndarray, np.ndarray, np.ndarray, np.ndarray]:
     """
     Télécharge, filtre et sépare les données EEG d'un sujet spécifique.
     

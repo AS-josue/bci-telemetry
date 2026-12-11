@@ -1,0 +1,6 @@
+,S2,Moyenne,Ecart vs N0,Sujets > N0
+"N0. Nouvel utilisateur, 0 label",57.84,57.84,0.0,
+N1. + 10 essais labélisés (poids 1),58.21,58.21,0.37,1.0
+N2. + 10 essais labélisés (poids 20),57.46,57.46,-0.37,0.0
+N3. + 10 essais labélisés (poids 50),57.09,57.09,-0.75,0.0
+"R.  Contrôle : même sujet, veille (test 5, A)",66.42,66.42,8.58,1.0

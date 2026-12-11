@@ -20,14 +20,17 @@ Lignes du tableau :
 
 La précision de chaque sujet est calculée sur ses DEUX sessions (2 x 134 essais de test).
 
-Utilisation (même dossier que main.py et src/) :
-    python banc_essai_6.py --cibles 2 --pool 1 2 3 4     # essai rapide (4 sujets chargés)
-    python banc_essai_6.py                               # les 9 sujets (compte 15 à 25 minutes)
+Utilisation (depuis la racine du projet) :
+    python -m experiments.banc_essai_6 --cibles 2 --pool 1 2 3 4     # essai rapide (4 sujets chargés)
+    python -m experiments.banc_essai_6                               # les 9 sujets (compte 5 à 10 minutes)
+
+Résultats : results/banc_06/ (un essai partiel a son propre nom et n'écrase pas le banc complet).
 """
 import argparse
 import time
 import traceback
 import warnings
+from pathlib import Path
 
 import numpy as np
 import pandas as pd
@@ -47,6 +50,8 @@ FS = 128.0
 N_CALIB = 10
 FENETRE_RECENTRAGE = 30
 DEBUT_S, FIN_S = 0.5, 2.5
+TOUS_LES_SUJETS = list(range(1, 10))
+DOSSIER_RESULTATS = Path(__file__).resolve().parents[1] / "results" / "banc_06"
 
 LIGNES = [
     "N0. Nouvel utilisateur, 0 label",
@@ -138,10 +143,18 @@ def evaluer_cible(cible, donnees, pool):
     return {nom: bons[nom] / n_total for nom in LIGNES}, n_total
 
 
+def chemin_csv(cibles, pool):
+    """Nom du CSV : le banc complet et les essais partiels ne s'écrasent pas."""
+    nom = "resultats_banc_essai_test6"
+    if sorted(set(cibles)) != TOUS_LES_SUJETS or sorted(set(pool)) != TOUS_LES_SUJETS:
+        nom += "_partiel_cibles" + "-".join(map(str, cibles)) + "_pool" + "-".join(map(str, pool))
+    return DOSSIER_RESULTATS / f"{nom}.csv"
+
+
 def main():
     parser = argparse.ArgumentParser()
-    parser.add_argument("--cibles", type=int, nargs="+", default=list(range(1, 10)))
-    parser.add_argument("--pool", type=int, nargs="+", default=list(range(1, 10)))
+    parser.add_argument("--cibles", type=int, nargs="+", default=TOUS_LES_SUJETS)
+    parser.add_argument("--pool", type=int, nargs="+", default=TOUS_LES_SUJETS)
     args = parser.parse_args()
 
     a_charger = sorted(set(args.cibles) | set(args.pool))
@@ -176,8 +189,10 @@ def main():
     pd.set_option("display.max_columns", 30)
     print(f"\n=== NOUVEL UTILISATEUR : PRÉCISION (%), {n_total} essais de test par sujet (2 sessions) ===\n")
     print(df.round(1).to_string())
-    df.round(2).to_csv("resultats_banc_essai_test6.csv")
-    print("\nFichier sauvegardé : resultats_banc_essai_test6.csv")
+    sortie = chemin_csv(args.cibles, args.pool)
+    sortie.parent.mkdir(parents=True, exist_ok=True)
+    df.round(2).to_csv(sortie)
+    print(f"\nFichier sauvegardé : {sortie}")
 
 
 if __name__ == "__main__":

@@ -6,7 +6,7 @@ Il ne sait jamais quand les essais commencent : les repères servent UNIQUEMENT 
 
 Lignes (une seule chose change à chaque ligne) :
   R0  déclenche dès que le détecteur "action" dépasse 0,5 (brut)
-  R1  + seuil appris sur l'AUTRE session (visé : 2 fausses commandes par minute de repos)
+  R1  + seuil appris sur l'AUTRE session (visé : 1 fausse commande par minute de repos)
   R2  + lissage : moyenne des 3 dernières décisions
   R3  + détecteur qui a appris "rien" sur toutes les pauses ET sur pieds/langue
   R4  + côté (gauche/droite) choisi 1 s après le déclenchement
@@ -53,7 +53,10 @@ TRAINE_S = DUREE_S      # juste après, la fenêtre de 2 s contient encore de l'
 REFRACTAIRE_S = 4.0     # délai minimal entre deux commandes
 LISSAGE = 3             # nombre de décisions moyennées (R2 et suivantes)
 ATTENTE_COTE = 2        # R4 : 2 décisions = 1 s
-CIBLE_FA = 2.0          # fausses commandes par minute de repos visées sur la session d'entraînement
+CIBLE_FA = 1.0          # fausses commandes par minute de repos visées sur la session d'entraînement
+LIMITE_FA = 2.0         # limite maximale acceptée sur la session testée (fausses/min)
+SEUIL_PROTO = 60.0      # commandes justes (%) minimum pour un prototype
+SEUIL_PARTIEL = 40.0    # commandes justes (%) minimum pour un résultat partiel
 LIGNES = {
     "R0": {"detecteur": "base", "lissage": 1, "attente": 0, "appris": False},
     "R1": {"detecteur": "base", "lissage": 1, "attente": 0, "appris": True},
@@ -426,8 +429,8 @@ def rapport(df):
     m = {l: {x: par_sujet(df, l, x).mean() for x in ("juste", "fa_repos_min", "autres_touches")}
          for l in LIGNES}
     fa = m["R2"]["fa_repos_min"]
-    print(f"  Seuil appris la veille : {fa:.1f} fausses/min le jour testé (visé {CIBLE_FA:.0f}) -> "
-          f"{'il tient' if fa <= 3 else 'il ne se transfère pas'} (limite 3)")
+    print(f"  Seuil appris la veille : {fa:.1f} fausses/min le jour testé (visé {CIBLE_FA:.1f}) -> "
+          f"{'il tient' if fa <= LIMITE_FA else 'il ne se transfère pas'} (limite {LIMITE_FA:.1f})")
     lisse = m["R2"]["juste"] >= m["R1"]["juste"] and fa <= m["R1"]["fa_repos_min"] + 0.5
     print(f"  Lissage (R2) : {'adopté' if lisse else 'non adopté'} "
           "(commande juste au moins égale, fausses/min pas plus de +0,5)")
@@ -440,8 +443,8 @@ def rapport(df):
           "(au moins +3 pts, au prix de 1 s de délai)")
     for l in ("R2", "R3", "R4"):
         juste, faux = m[l]["juste"], m[l]["fa_repos_min"]
-        verdict = ("minimum prototype atteint" if juste >= 50 and faux <= 3
-                   else "partiel" if juste >= 30 and faux <= 3 else "insuffisant")
+        verdict = ("minimum prototype atteint" if juste >= SEUIL_PROTO and faux <= LIMITE_FA
+                   else "partiel" if juste >= SEUIL_PARTIEL and faux <= LIMITE_FA else "insuffisant")
         hasard = 50 * (1 - np.exp(-faux * IMAGERIE_S / 60))
         print(f"  {NOMS[l]} : {juste:.1f} % de commandes justes, {faux:.1f} fausses/min -> {verdict} "
               f"(au hasard, même débit de fausses : {hasard:.0f} %)")

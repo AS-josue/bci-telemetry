@@ -13,3 +13,6 @@ __pycache__/
 
 # Pilotage IA local (non publie sur GitHub)
 .ai/
+
+# Flux intermediaires pseudo-online (locaux uniquement)
+results/**/*.npz

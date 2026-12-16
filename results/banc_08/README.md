@@ -91,4 +91,4 @@ Les critères du Banc 8 rejetant `R2` et `R3` mais adoptant le côté différé 
 - `resultats_banc_essai_test8.csv` : métriques complètes des 9 sujets (`P0` et `R0`–`R4`).
 - `resultats_banc_essai_test8_commandes.csv` : journal individuel des `16 205` commandes émises (`R0`–`R4`).
 - `analyse_flux_banc8.csv` : réévaluation `R1d`, hasard par décalage circulaire et métriques de l'étape 9a.
-- `resultats_banc_essai_test8_partiel_sujets1.csv` / `…_commandes_partiel_sujets1.csv` : exécution de contrôle sur S1 seul (optionnel si conservé en local).
+- `resultats_banc_essai_test8_partiel_sujets1.csv` / `…_commandes_partiel_sujets1.csv` : exécution de contrôle sur S1 seul

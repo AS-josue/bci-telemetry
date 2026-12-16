@@ -61,4 +61,3 @@ Vérifier si apprendre le détecteur (`L1`) ou le classifieur gauche/droite (`L2
 ## Fichiers CSV associés
 - `resultats_banc_essai_test9.csv` : métriques complètes des 9 sujets (toutes les combinaisons `C`, `L0`–`L3` et croisées).
 - `resultats_banc_essai_test9_commandes.csv` : journal individuel des `24 238` commandes émises.
-- `resultats_banc_essai_test9_partiel_sujets1.csv` / `…_commandes_partiel_sujets1.csv` : exécution de contrôle sur S1 seul (optionnel si conservé en local).

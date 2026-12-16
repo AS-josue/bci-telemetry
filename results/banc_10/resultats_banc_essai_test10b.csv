@@ -1,0 +1,1729 @@
+sujet,sens,vu,config,mesure,valeur
+1,A->B,-,controle,ecart_banc9,0.0
+1,A->B,-,controle,juste_ideal_2classes,80.59701492537313
+1,A->B,feet,controle,negatifs_ajoutes,72.0
+1,A->B,feet,D0,seuil,0.5110370065014164
+1,A->B,feet,D0,acceptation_appris,14.492753623188406
+1,A->B,feet,D0,juste,76.86567164179104
+1,A->B,feet,D0,mauvais_cote,14.17910447761194
+1,A->B,feet,D0,sans_reponse,8.955223880597014
+1,A->B,feet,D0,latence_s,2.3240000000000123
+1,A->B,feet,D0,acceptation_testee,12.676056338028168
+1,A->B,feet,D0,acceptation_apprise,7.142857142857142
+1,A->B,feet,D0+,juste,76.86567164179104
+1,A->B,feet,D0+,mauvais_cote,14.17910447761194
+1,A->B,feet,D0+,sans_reponse,8.955223880597014
+1,A->B,feet,D0+,latence_s,3.3239999999999554
+1,A->B,feet,D0+,acceptation_testee,12.676056338028168
+1,A->B,feet,D0+,acceptation_apprise,7.142857142857142
+1,A->B,feet,D0 bis,seuil,0.6697093054896438
+1,A->B,feet,D0 bis,acceptation_appris,14.492753623188406
+1,A->B,feet,D0 bis,juste,67.91044776119402
+1,A->B,feet,D0 bis,mauvais_cote,16.417910447761194
+1,A->B,feet,D0 bis,sans_reponse,15.671641791044777
+1,A->B,feet,D0 bis,latence_s,2.3559999999999945
+1,A->B,feet,D0 bis,acceptation_testee,2.8169014084507045
+1,A->B,feet,D0 bis,acceptation_apprise,1.4285714285714286
+1,A->B,feet,D0,juste_ideal,82.08955223880598
+1,A->B,feet,D1,seuil,0.22623640985585064
+1,A->B,feet,D1,acceptation_appris,14.492753623188406
+1,A->B,feet,D1,juste,81.34328358208955
+1,A->B,feet,D1,mauvais_cote,14.17910447761194
+1,A->B,feet,D1,sans_reponse,4.477611940298507
+1,A->B,feet,D1,latence_s,2.2799999999999727
+1,A->B,feet,D1,acceptation_testee,15.492957746478872
+1,A->B,feet,D1,acceptation_apprise,8.571428571428571
+1,A->B,feet,D1+,juste,80.59701492537313
+1,A->B,feet,D1+,mauvais_cote,14.925373134328357
+1,A->B,feet,D1+,sans_reponse,4.477611940298507
+1,A->B,feet,D1+,latence_s,3.2799999999999727
+1,A->B,feet,D1+,acceptation_testee,15.492957746478872
+1,A->B,feet,D1+,acceptation_apprise,8.571428571428571
+1,A->B,feet,D1 bis,seuil,0.4165891992460222
+1,A->B,feet,D1 bis,acceptation_appris,14.492753623188406
+1,A->B,feet,D1 bis,juste,79.8507462686567
+1,A->B,feet,D1 bis,mauvais_cote,13.432835820895523
+1,A->B,feet,D1 bis,sans_reponse,6.7164179104477615
+1,A->B,feet,D1 bis,latence_s,2.316000000000031
+1,A->B,feet,D1 bis,acceptation_testee,4.225352112676056
+1,A->B,feet,D1 bis,acceptation_apprise,1.4285714285714286
+1,A->B,feet,D1,juste_ideal,83.5820895522388
+1,A->B,tongue,controle,negatifs_ajoutes,72.0
+1,A->B,tongue,D0,seuil,0.6697093054896438
+1,A->B,tongue,D0,acceptation_appris,14.492753623188406
+1,A->B,tongue,D0,juste,67.91044776119402
+1,A->B,tongue,D0,mauvais_cote,16.417910447761194
+1,A->B,tongue,D0,sans_reponse,15.671641791044777
+1,A->B,tongue,D0,latence_s,2.3559999999999945
+1,A->B,tongue,D0,acceptation_testee,1.4285714285714286
+1,A->B,tongue,D0,acceptation_apprise,2.8169014084507045
+1,A->B,tongue,D0+,juste,70.8955223880597
+1,A->B,tongue,D0+,mauvais_cote,13.432835820895523
+1,A->B,tongue,D0+,sans_reponse,15.671641791044777
+1,A->B,tongue,D0+,latence_s,3.352000000000004
+1,A->B,tongue,D0+,acceptation_testee,1.4285714285714286
+1,A->B,tongue,D0+,acceptation_apprise,2.8169014084507045
+1,A->B,tongue,D0 bis,seuil,0.5110370065014164
+1,A->B,tongue,D0 bis,acceptation_appris,14.492753623188406
+1,A->B,tongue,D0 bis,juste,76.86567164179104
+1,A->B,tongue,D0 bis,mauvais_cote,14.17910447761194
+1,A->B,tongue,D0 bis,sans_reponse,8.955223880597014
+1,A->B,tongue,D0 bis,latence_s,2.3240000000000123
+1,A->B,tongue,D0 bis,acceptation_testee,7.142857142857142
+1,A->B,tongue,D0 bis,acceptation_apprise,12.676056338028168
+1,A->B,tongue,D0,juste_ideal,80.59701492537313
+1,A->B,tongue,D1,seuil,0.5379093101834969
+1,A->B,tongue,D1,acceptation_appris,14.492753623188406
+1,A->B,tongue,D1,juste,76.11940298507463
+1,A->B,tongue,D1,mauvais_cote,14.925373134328357
+1,A->B,tongue,D1,sans_reponse,8.955223880597014
+1,A->B,tongue,D1,latence_s,2.323999999999984
+1,A->B,tongue,D1,acceptation_testee,1.4285714285714286
+1,A->B,tongue,D1,acceptation_apprise,0.0
+1,A->B,tongue,D1+,juste,76.86567164179104
+1,A->B,tongue,D1+,mauvais_cote,14.17910447761194
+1,A->B,tongue,D1+,sans_reponse,8.955223880597014
+1,A->B,tongue,D1+,latence_s,3.316000000000031
+1,A->B,tongue,D1+,acceptation_testee,1.4285714285714286
+1,A->B,tongue,D1+,acceptation_apprise,0.0
+1,A->B,tongue,D1 bis,seuil,0.2146798101534799
+1,A->B,tongue,D1 bis,acceptation_appris,14.492753623188406
+1,A->B,tongue,D1 bis,juste,82.08955223880598
+1,A->B,tongue,D1 bis,mauvais_cote,14.925373134328357
+1,A->B,tongue,D1 bis,sans_reponse,2.9850746268656714
+1,A->B,tongue,D1 bis,latence_s,2.2799999999999727
+1,A->B,tongue,D1 bis,acceptation_testee,17.142857142857142
+1,A->B,tongue,D1 bis,acceptation_apprise,15.492957746478872
+1,A->B,tongue,D1,juste_ideal,82.83582089552239
+1,B->A,-,controle,ecart_banc9,0.0
+1,B->A,-,controle,juste_ideal_2classes,82.83582089552239
+1,B->A,feet,controle,negatifs_ajoutes,72.0
+1,B->A,feet,D0,seuil,0.5690798573084664
+1,B->A,feet,D0,acceptation_appris,14.084507042253522
+1,B->A,feet,D0,juste,85.07462686567165
+1,B->A,feet,D0,mauvais_cote,11.194029850746269
+1,B->A,feet,D0,sans_reponse,3.731343283582089
+1,B->A,feet,D0,latence_s,2.279999999999987
+1,B->A,feet,D0,acceptation_testee,23.18840579710145
+1,B->A,feet,D0,acceptation_apprise,37.68115942028986
+1,B->A,feet,D0+,juste,77.61194029850746
+1,B->A,feet,D0+,mauvais_cote,18.65671641791045
+1,B->A,feet,D0+,sans_reponse,3.731343283582089
+1,B->A,feet,D0+,latence_s,3.26400000000001
+1,B->A,feet,D0+,acceptation_testee,23.18840579710145
+1,B->A,feet,D0+,acceptation_apprise,37.68115942028986
+1,B->A,feet,D0 bis,seuil,0.5261982485221698
+1,B->A,feet,D0 bis,acceptation_appris,14.285714285714285
+1,B->A,feet,D0 bis,juste,85.07462686567165
+1,B->A,feet,D0 bis,mauvais_cote,11.940298507462686
+1,B->A,feet,D0 bis,sans_reponse,2.9850746268656714
+1,B->A,feet,D0 bis,latence_s,2.26400000000001
+1,B->A,feet,D0 bis,acceptation_testee,26.08695652173913
+1,B->A,feet,D0 bis,acceptation_apprise,40.57971014492754
+1,B->A,feet,D0,juste_ideal,84.32835820895522
+1,B->A,feet,D1,seuil,0.36030518849047255
+1,B->A,feet,D1,acceptation_appris,14.084507042253522
+1,B->A,feet,D1,juste,86.56716417910447
+1,B->A,feet,D1,mauvais_cote,11.940298507462686
+1,B->A,feet,D1,sans_reponse,1.4925373134328357
+1,B->A,feet,D1,latence_s,2.2459999999999525
+1,B->A,feet,D1,acceptation_testee,20.28985507246377
+1,B->A,feet,D1,acceptation_apprise,40.57971014492754
+1,B->A,feet,D1+,juste,81.34328358208955
+1,B->A,feet,D1+,mauvais_cote,17.16417910447761
+1,B->A,feet,D1+,sans_reponse,1.4925373134328357
+1,B->A,feet,D1+,latence_s,3.2320000000000277
+1,B->A,feet,D1+,acceptation_testee,20.28985507246377
+1,B->A,feet,D1+,acceptation_apprise,40.57971014492754
+1,B->A,feet,D1 bis,seuil,0.31313679766673935
+1,B->A,feet,D1 bis,acceptation_appris,14.285714285714285
+1,B->A,feet,D1 bis,juste,86.56716417910447
+1,B->A,feet,D1 bis,mauvais_cote,11.940298507462686
+1,B->A,feet,D1 bis,sans_reponse,1.4925373134328357
+1,B->A,feet,D1 bis,latence_s,2.2439999999999145
+1,B->A,feet,D1 bis,acceptation_testee,23.18840579710145
+1,B->A,feet,D1 bis,acceptation_apprise,43.47826086956522
+1,B->A,feet,D1,juste_ideal,86.56716417910447
+1,B->A,tongue,controle,negatifs_ajoutes,72.0
+1,B->A,tongue,D0,seuil,0.5261982485221698
+1,B->A,tongue,D0,acceptation_appris,14.285714285714285
+1,B->A,tongue,D0,juste,85.07462686567165
+1,B->A,tongue,D0,mauvais_cote,11.940298507462686
+1,B->A,tongue,D0,sans_reponse,2.9850746268656714
+1,B->A,tongue,D0,latence_s,2.26400000000001
+1,B->A,tongue,D0,acceptation_testee,40.57971014492754
+1,B->A,tongue,D0,acceptation_apprise,26.08695652173913
+1,B->A,tongue,D0+,juste,79.1044776119403
+1,B->A,tongue,D0+,mauvais_cote,17.91044776119403
+1,B->A,tongue,D0+,sans_reponse,2.9850746268656714
+1,B->A,tongue,D0+,latence_s,3.2459999999999525
+1,B->A,tongue,D0+,acceptation_testee,40.57971014492754
+1,B->A,tongue,D0+,acceptation_apprise,26.08695652173913
+1,B->A,tongue,D0 bis,seuil,0.5690798573084664
+1,B->A,tongue,D0 bis,acceptation_appris,14.084507042253522
+1,B->A,tongue,D0 bis,juste,85.07462686567165
+1,B->A,tongue,D0 bis,mauvais_cote,11.194029850746269
+1,B->A,tongue,D0 bis,sans_reponse,3.731343283582089
+1,B->A,tongue,D0 bis,latence_s,2.279999999999987
+1,B->A,tongue,D0 bis,acceptation_testee,37.68115942028986
+1,B->A,tongue,D0 bis,acceptation_apprise,23.18840579710145
+1,B->A,tongue,D0,juste_ideal,79.8507462686567
+1,B->A,tongue,D1,seuil,0.2975082366213466
+1,B->A,tongue,D1,acceptation_appris,14.285714285714285
+1,B->A,tongue,D1,juste,85.82089552238806
+1,B->A,tongue,D1,mauvais_cote,12.686567164179104
+1,B->A,tongue,D1,sans_reponse,1.4925373134328357
+1,B->A,tongue,D1,latence_s,2.2479999999999905
+1,B->A,tongue,D1,acceptation_testee,44.927536231884055
+1,B->A,tongue,D1,acceptation_apprise,18.84057971014493
+1,B->A,tongue,D1+,juste,81.34328358208955
+1,B->A,tongue,D1+,mauvais_cote,17.16417910447761
+1,B->A,tongue,D1+,sans_reponse,1.4925373134328357
+1,B->A,tongue,D1+,latence_s,3.2320000000000277
+1,B->A,tongue,D1+,acceptation_testee,44.927536231884055
+1,B->A,tongue,D1+,acceptation_apprise,18.84057971014493
+1,B->A,tongue,D1 bis,seuil,0.290296524304778
+1,B->A,tongue,D1 bis,acceptation_appris,14.084507042253522
+1,B->A,tongue,D1 bis,juste,85.82089552238806
+1,B->A,tongue,D1 bis,mauvais_cote,12.686567164179104
+1,B->A,tongue,D1 bis,sans_reponse,1.4925373134328357
+1,B->A,tongue,D1 bis,latence_s,2.2479999999999905
+1,B->A,tongue,D1 bis,acceptation_testee,46.3768115942029
+1,B->A,tongue,D1 bis,acceptation_apprise,20.28985507246377
+1,B->A,tongue,D1,juste_ideal,83.5820895522388
+2,A->B,-,controle,ecart_banc9,0.0
+2,A->B,-,controle,juste_ideal_2classes,13.432835820895523
+2,A->B,feet,controle,negatifs_ajoutes,72.0
+2,A->B,feet,D0,seuil,0.8836672772892059
+2,A->B,feet,D0,acceptation_appris,14.084507042253522
+2,A->B,feet,D0,juste,2.2388059701492535
+2,A->B,feet,D0,mauvais_cote,2.2388059701492535
+2,A->B,feet,D0,sans_reponse,95.52238805970148
+2,A->B,feet,D0,latence_s,2.4879999999999427
+2,A->B,feet,D0,acceptation_testee,12.676056338028168
+2,A->B,feet,D0,acceptation_apprise,7.142857142857142
+2,A->B,feet,D0+,juste,2.2388059701492535
+2,A->B,feet,D0+,mauvais_cote,2.2388059701492535
+2,A->B,feet,D0+,sans_reponse,95.52238805970148
+2,A->B,feet,D0+,latence_s,3.4879999999999427
+2,A->B,feet,D0+,acceptation_testee,12.676056338028168
+2,A->B,feet,D0+,acceptation_apprise,7.142857142857142
+2,A->B,feet,D0 bis,seuil,0.9085643788041491
+2,A->B,feet,D0 bis,acceptation_appris,14.285714285714285
+2,A->B,feet,D0 bis,juste,1.4925373134328357
+2,A->B,feet,D0 bis,mauvais_cote,0.0
+2,A->B,feet,D0 bis,sans_reponse,98.50746268656717
+2,A->B,feet,D0 bis,latence_s,2.2439999999999714
+2,A->B,feet,D0 bis,acceptation_testee,4.225352112676056
+2,A->B,feet,D0 bis,acceptation_apprise,2.857142857142857
+2,A->B,feet,D0,juste_ideal,14.17910447761194
+2,A->B,feet,D1,seuil,0.7575773704262412
+2,A->B,feet,D1,acceptation_appris,14.084507042253522
+2,A->B,feet,D1,juste,11.940298507462686
+2,A->B,feet,D1,mauvais_cote,5.223880597014925
+2,A->B,feet,D1,sans_reponse,82.83582089552239
+2,A->B,feet,D1,latence_s,2.362000000000009
+2,A->B,feet,D1,acceptation_testee,5.633802816901409
+2,A->B,feet,D1,acceptation_apprise,4.285714285714286
+2,A->B,feet,D1+,juste,8.955223880597014
+2,A->B,feet,D1+,mauvais_cote,8.208955223880597
+2,A->B,feet,D1+,sans_reponse,82.83582089552239
+2,A->B,feet,D1+,latence_s,3.4140000000000015
+2,A->B,feet,D1+,acceptation_testee,5.633802816901409
+2,A->B,feet,D1+,acceptation_apprise,4.285714285714286
+2,A->B,feet,D1 bis,seuil,0.6795465356436635
+2,A->B,feet,D1 bis,acceptation_appris,14.285714285714285
+2,A->B,feet,D1 bis,juste,21.641791044776117
+2,A->B,feet,D1 bis,mauvais_cote,10.44776119402985
+2,A->B,feet,D1 bis,sans_reponse,67.91044776119402
+2,A->B,feet,D1 bis,latence_s,2.3640000000000327
+2,A->B,feet,D1 bis,acceptation_testee,11.267605633802818
+2,A->B,feet,D1 bis,acceptation_apprise,7.142857142857142
+2,A->B,feet,D1,juste_ideal,27.611940298507463
+2,A->B,tongue,controle,negatifs_ajoutes,72.0
+2,A->B,tongue,D0,seuil,0.9085643788041491
+2,A->B,tongue,D0,acceptation_appris,14.285714285714285
+2,A->B,tongue,D0,juste,1.4925373134328357
+2,A->B,tongue,D0,mauvais_cote,0.0
+2,A->B,tongue,D0,sans_reponse,98.50746268656717
+2,A->B,tongue,D0,latence_s,2.2439999999999714
+2,A->B,tongue,D0,acceptation_testee,2.857142857142857
+2,A->B,tongue,D0,acceptation_apprise,4.225352112676056
+2,A->B,tongue,D0+,juste,1.4925373134328357
+2,A->B,tongue,D0+,mauvais_cote,0.0
+2,A->B,tongue,D0+,sans_reponse,98.50746268656717
+2,A->B,tongue,D0+,latence_s,3.2439999999999714
+2,A->B,tongue,D0+,acceptation_testee,2.857142857142857
+2,A->B,tongue,D0+,acceptation_apprise,4.225352112676056
+2,A->B,tongue,D0 bis,seuil,0.8836672772892059
+2,A->B,tongue,D0 bis,acceptation_appris,14.084507042253522
+2,A->B,tongue,D0 bis,juste,2.2388059701492535
+2,A->B,tongue,D0 bis,mauvais_cote,2.2388059701492535
+2,A->B,tongue,D0 bis,sans_reponse,95.52238805970148
+2,A->B,tongue,D0 bis,latence_s,2.4879999999999427
+2,A->B,tongue,D0 bis,acceptation_testee,7.142857142857142
+2,A->B,tongue,D0 bis,acceptation_apprise,12.676056338028168
+2,A->B,tongue,D0,juste_ideal,13.432835820895523
+2,A->B,tongue,D1,seuil,0.7619486923912366
+2,A->B,tongue,D1,acceptation_appris,14.285714285714285
+2,A->B,tongue,D1,juste,11.194029850746269
+2,A->B,tongue,D1,mauvais_cote,4.477611940298507
+2,A->B,tongue,D1,sans_reponse,84.32835820895522
+2,A->B,tongue,D1,latence_s,2.475999999999999
+2,A->B,tongue,D1,acceptation_testee,8.571428571428571
+2,A->B,tongue,D1,acceptation_apprise,5.633802816901409
+2,A->B,tongue,D1+,juste,8.955223880597014
+2,A->B,tongue,D1+,mauvais_cote,6.7164179104477615
+2,A->B,tongue,D1+,sans_reponse,84.32835820895522
+2,A->B,tongue,D1+,latence_s,3.4820000000000277
+2,A->B,tongue,D1+,acceptation_testee,8.571428571428571
+2,A->B,tongue,D1+,acceptation_apprise,5.633802816901409
+2,A->B,tongue,D1 bis,seuil,0.7502767552008462
+2,A->B,tongue,D1 bis,acceptation_appris,14.084507042253522
+2,A->B,tongue,D1 bis,juste,12.686567164179104
+2,A->B,tongue,D1 bis,mauvais_cote,5.223880597014925
+2,A->B,tongue,D1 bis,sans_reponse,82.08955223880598
+2,A->B,tongue,D1 bis,latence_s,2.475999999999999
+2,A->B,tongue,D1 bis,acceptation_testee,8.571428571428571
+2,A->B,tongue,D1 bis,acceptation_apprise,5.633802816901409
+2,A->B,tongue,D1,juste_ideal,17.91044776119403
+2,B->A,-,controle,ecart_banc9,0.0
+2,B->A,-,controle,juste_ideal_2classes,11.940298507462686
+2,B->A,feet,controle,negatifs_ajoutes,72.0
+2,B->A,feet,D0,seuil,0.7829739543699682
+2,B->A,feet,D0,acceptation_appris,14.084507042253522
+2,B->A,feet,D0,juste,21.641791044776117
+2,B->A,feet,D0,mauvais_cote,7.462686567164178
+2,B->A,feet,D0,sans_reponse,70.8955223880597
+2,B->A,feet,D0,latence_s,2.439999999999941
+2,B->A,feet,D0,acceptation_testee,21.12676056338028
+2,B->A,feet,D0,acceptation_apprise,42.857142857142854
+2,B->A,feet,D0+,juste,18.65671641791045
+2,B->A,feet,D0+,mauvais_cote,10.44776119402985
+2,B->A,feet,D0+,sans_reponse,70.8955223880597
+2,B->A,feet,D0+,latence_s,3.3640000000000327
+2,B->A,feet,D0+,acceptation_testee,21.12676056338028
+2,B->A,feet,D0+,acceptation_apprise,42.857142857142854
+2,B->A,feet,D0 bis,seuil,0.8448825208269266
+2,B->A,feet,D0 bis,acceptation_appris,14.285714285714285
+2,B->A,feet,D0 bis,juste,9.701492537313433
+2,B->A,feet,D0 bis,mauvais_cote,5.970149253731343
+2,B->A,feet,D0 bis,sans_reponse,84.32835820895522
+2,B->A,feet,D0 bis,latence_s,2.4840000000000373
+2,B->A,feet,D0 bis,acceptation_testee,8.450704225352112
+2,B->A,feet,D0 bis,acceptation_apprise,27.142857142857142
+2,B->A,feet,D0,juste_ideal,21.641791044776117
+2,B->A,feet,D1,seuil,0.6816608384171708
+2,B->A,feet,D1,acceptation_appris,14.084507042253522
+2,B->A,feet,D1,juste,30.597014925373134
+2,B->A,feet,D1,mauvais_cote,11.194029850746269
+2,B->A,feet,D1,sans_reponse,58.2089552238806
+2,B->A,feet,D1,latence_s,2.3559999999999945
+2,B->A,feet,D1,acceptation_testee,16.901408450704224
+2,B->A,feet,D1,acceptation_apprise,10.0
+2,B->A,feet,D1+,juste,22.388059701492537
+2,B->A,feet,D1+,mauvais_cote,19.402985074626866
+2,B->A,feet,D1+,sans_reponse,58.2089552238806
+2,B->A,feet,D1+,latence_s,3.343999999999994
+2,B->A,feet,D1+,acceptation_testee,16.901408450704224
+2,B->A,feet,D1+,acceptation_apprise,10.0
+2,B->A,feet,D1 bis,seuil,0.6266335932048666
+2,B->A,feet,D1 bis,acceptation_appris,14.285714285714285
+2,B->A,feet,D1 bis,juste,40.298507462686565
+2,B->A,feet,D1 bis,mauvais_cote,14.17910447761194
+2,B->A,feet,D1 bis,sans_reponse,45.52238805970149
+2,B->A,feet,D1 bis,latence_s,2.405999999999949
+2,B->A,feet,D1 bis,acceptation_testee,28.169014084507044
+2,B->A,feet,D1 bis,acceptation_apprise,14.285714285714285
+2,B->A,feet,D1,juste_ideal,34.32835820895522
+2,B->A,tongue,controle,negatifs_ajoutes,72.0
+2,B->A,tongue,D0,seuil,0.8448825208269266
+2,B->A,tongue,D0,acceptation_appris,14.285714285714285
+2,B->A,tongue,D0,juste,9.701492537313433
+2,B->A,tongue,D0,mauvais_cote,5.970149253731343
+2,B->A,tongue,D0,sans_reponse,84.32835820895522
+2,B->A,tongue,D0,latence_s,2.4840000000000373
+2,B->A,tongue,D0,acceptation_testee,27.142857142857142
+2,B->A,tongue,D0,acceptation_apprise,8.450704225352112
+2,B->A,tongue,D0+,juste,7.462686567164178
+2,B->A,tongue,D0+,mauvais_cote,8.208955223880597
+2,B->A,tongue,D0+,sans_reponse,84.32835820895522
+2,B->A,tongue,D0+,latence_s,3.6380000000000905
+2,B->A,tongue,D0+,acceptation_testee,27.142857142857142
+2,B->A,tongue,D0+,acceptation_apprise,8.450704225352112
+2,B->A,tongue,D0 bis,seuil,0.7829739543699682
+2,B->A,tongue,D0 bis,acceptation_appris,14.084507042253522
+2,B->A,tongue,D0 bis,juste,21.641791044776117
+2,B->A,tongue,D0 bis,mauvais_cote,7.462686567164178
+2,B->A,tongue,D0 bis,sans_reponse,70.8955223880597
+2,B->A,tongue,D0 bis,latence_s,2.439999999999941
+2,B->A,tongue,D0 bis,acceptation_testee,42.857142857142854
+2,B->A,tongue,D0 bis,acceptation_apprise,21.12676056338028
+2,B->A,tongue,D0,juste_ideal,8.955223880597014
+2,B->A,tongue,D1,seuil,0.761838464953682
+2,B->A,tongue,D1,acceptation_appris,14.285714285714285
+2,B->A,tongue,D1,juste,18.65671641791045
+2,B->A,tongue,D1,mauvais_cote,6.7164179104477615
+2,B->A,tongue,D1,sans_reponse,74.6268656716418
+2,B->A,tongue,D1,latence_s,2.4839999999999236
+2,B->A,tongue,D1,acceptation_testee,10.0
+2,B->A,tongue,D1,acceptation_apprise,12.676056338028168
+2,B->A,tongue,D1+,juste,12.686567164179104
+2,B->A,tongue,D1+,mauvais_cote,12.686567164179104
+2,B->A,tongue,D1+,sans_reponse,74.6268656716418
+2,B->A,tongue,D1+,latence_s,3.372000000000071
+2,B->A,tongue,D1+,acceptation_testee,10.0
+2,B->A,tongue,D1+,acceptation_apprise,12.676056338028168
+2,B->A,tongue,D1 bis,seuil,0.6099805231289253
+2,B->A,tongue,D1 bis,acceptation_appris,14.084507042253522
+2,B->A,tongue,D1 bis,juste,38.80597014925373
+2,B->A,tongue,D1 bis,mauvais_cote,13.432835820895523
+2,B->A,tongue,D1 bis,sans_reponse,47.76119402985074
+2,B->A,tongue,D1 bis,latence_s,2.358000000000061
+2,B->A,tongue,D1 bis,acceptation_testee,38.57142857142858
+2,B->A,tongue,D1 bis,acceptation_apprise,23.943661971830984
+2,B->A,tongue,D1,juste_ideal,32.83582089552239
+3,A->B,-,controle,ecart_banc9,0.0
+3,A->B,-,controle,juste_ideal_2classes,80.59701492537313
+3,A->B,feet,controle,negatifs_ajoutes,72.0
+3,A->B,feet,D0,seuil,0.5702837984406847
+3,A->B,feet,D0,acceptation_appris,14.084507042253522
+3,A->B,feet,D0,juste,86.56716417910447
+3,A->B,feet,D0,mauvais_cote,2.9850746268656714
+3,A->B,feet,D0,sans_reponse,10.44776119402985
+3,A->B,feet,D0,latence_s,2.280000000000001
+3,A->B,feet,D0,acceptation_testee,8.450704225352112
+3,A->B,feet,D0,acceptation_apprise,54.285714285714285
+3,A->B,feet,D0+,juste,87.31343283582089
+3,A->B,feet,D0+,mauvais_cote,2.2388059701492535
+3,A->B,feet,D0+,sans_reponse,10.44776119402985
+3,A->B,feet,D0+,latence_s,3.2799999999999727
+3,A->B,feet,D0+,acceptation_testee,8.450704225352112
+3,A->B,feet,D0+,acceptation_apprise,54.285714285714285
+3,A->B,feet,D0 bis,seuil,0.9344277736534249
+3,A->B,feet,D0 bis,acceptation_appris,14.285714285714285
+3,A->B,feet,D0 bis,juste,37.3134328358209
+3,A->B,feet,D0 bis,mauvais_cote,0.0
+3,A->B,feet,D0 bis,sans_reponse,62.68656716417911
+3,A->B,feet,D0 bis,latence_s,2.4799999999999613
+3,A->B,feet,D0 bis,acceptation_testee,0.0
+3,A->B,feet,D0 bis,acceptation_apprise,5.714285714285714
+3,A->B,feet,D0,juste_ideal,93.28358208955224
+3,A->B,feet,D1,seuil,0.3042832118236653
+3,A->B,feet,D1,acceptation_appris,14.084507042253522
+3,A->B,feet,D1,juste,93.28358208955224
+3,A->B,feet,D1,mauvais_cote,2.9850746268656714
+3,A->B,feet,D1,sans_reponse,3.731343283582089
+3,A->B,feet,D1,latence_s,2.2799999999999727
+3,A->B,feet,D1,acceptation_testee,12.676056338028168
+3,A->B,feet,D1,acceptation_apprise,37.142857142857146
+3,A->B,feet,D1+,juste,94.02985074626866
+3,A->B,feet,D1+,mauvais_cote,2.2388059701492535
+3,A->B,feet,D1+,sans_reponse,3.731343283582089
+3,A->B,feet,D1+,latence_s,3.2799999999999727
+3,A->B,feet,D1+,acceptation_testee,12.676056338028168
+3,A->B,feet,D1+,acceptation_apprise,37.142857142857146
+3,A->B,feet,D1 bis,seuil,0.7172887718919222
+3,A->B,feet,D1 bis,acceptation_appris,14.285714285714285
+3,A->B,feet,D1 bis,juste,74.6268656716418
+3,A->B,feet,D1 bis,mauvais_cote,2.9850746268656714
+3,A->B,feet,D1 bis,sans_reponse,22.388059701492537
+3,A->B,feet,D1 bis,latence_s,2.354000000000042
+3,A->B,feet,D1 bis,acceptation_testee,1.4084507042253522
+3,A->B,feet,D1 bis,acceptation_apprise,2.857142857142857
+3,A->B,feet,D1,juste_ideal,95.52238805970148
+3,A->B,tongue,controle,negatifs_ajoutes,72.0
+3,A->B,tongue,D0,seuil,0.9344277736534249
+3,A->B,tongue,D0,acceptation_appris,14.285714285714285
+3,A->B,tongue,D0,juste,37.3134328358209
+3,A->B,tongue,D0,mauvais_cote,0.0
+3,A->B,tongue,D0,sans_reponse,62.68656716417911
+3,A->B,tongue,D0,latence_s,2.4799999999999613
+3,A->B,tongue,D0,acceptation_testee,5.714285714285714
+3,A->B,tongue,D0,acceptation_apprise,0.0
+3,A->B,tongue,D0+,juste,36.56716417910448
+3,A->B,tongue,D0+,mauvais_cote,0.7462686567164178
+3,A->B,tongue,D0+,sans_reponse,62.68656716417911
+3,A->B,tongue,D0+,latence_s,3.475999999999999
+3,A->B,tongue,D0+,acceptation_testee,5.714285714285714
+3,A->B,tongue,D0+,acceptation_apprise,0.0
+3,A->B,tongue,D0 bis,seuil,0.5702837984406847
+3,A->B,tongue,D0 bis,acceptation_appris,14.084507042253522
+3,A->B,tongue,D0 bis,juste,86.56716417910447
+3,A->B,tongue,D0 bis,mauvais_cote,2.9850746268656714
+3,A->B,tongue,D0 bis,sans_reponse,10.44776119402985
+3,A->B,tongue,D0 bis,latence_s,2.280000000000001
+3,A->B,tongue,D0 bis,acceptation_testee,54.285714285714285
+3,A->B,tongue,D0 bis,acceptation_apprise,8.450704225352112
+3,A->B,tongue,D0,juste_ideal,60.447761194029844
+3,A->B,tongue,D1,seuil,0.9091460639530025
+3,A->B,tongue,D1,acceptation_appris,14.285714285714285
+3,A->B,tongue,D1,juste,55.970149253731336
+3,A->B,tongue,D1,mauvais_cote,2.2388059701492535
+3,A->B,tongue,D1,sans_reponse,41.7910447761194
+3,A->B,tongue,D1,latence_s,2.447999999999979
+3,A->B,tongue,D1,acceptation_testee,5.714285714285714
+3,A->B,tongue,D1,acceptation_apprise,0.0
+3,A->B,tongue,D1+,juste,55.223880597014926
+3,A->B,tongue,D1+,mauvais_cote,2.9850746268656714
+3,A->B,tongue,D1+,sans_reponse,41.7910447761194
+3,A->B,tongue,D1+,latence_s,3.433999999999969
+3,A->B,tongue,D1+,acceptation_testee,5.714285714285714
+3,A->B,tongue,D1+,acceptation_apprise,0.0
+3,A->B,tongue,D1 bis,seuil,0.29983637110926414
+3,A->B,tongue,D1 bis,acceptation_appris,14.084507042253522
+3,A->B,tongue,D1 bis,juste,92.53731343283582
+3,A->B,tongue,D1 bis,mauvais_cote,2.9850746268656714
+3,A->B,tongue,D1 bis,sans_reponse,4.477611940298507
+3,A->B,tongue,D1 bis,latence_s,2.26400000000001
+3,A->B,tongue,D1 bis,acceptation_testee,58.57142857142858
+3,A->B,tongue,D1 bis,acceptation_apprise,9.859154929577464
+3,A->B,tongue,D1,juste_ideal,79.8507462686567
+3,B->A,-,controle,ecart_banc9,0.0
+3,B->A,-,controle,juste_ideal_2classes,78.35820895522389
+3,B->A,feet,controle,negatifs_ajoutes,72.0
+3,B->A,feet,D0,seuil,0.4694361490032406
+3,B->A,feet,D0,acceptation_appris,14.084507042253522
+3,B->A,feet,D0,juste,86.56716417910447
+3,B->A,feet,D0,mauvais_cote,7.462686567164178
+3,B->A,feet,D0,sans_reponse,5.970149253731343
+3,B->A,feet,D0,latence_s,2.323999999999984
+3,B->A,feet,D0,acceptation_testee,21.12676056338028
+3,B->A,feet,D0,acceptation_apprise,52.85714285714286
+3,B->A,feet,D0+,juste,87.31343283582089
+3,B->A,feet,D0+,mauvais_cote,6.7164179104477615
+3,B->A,feet,D0+,sans_reponse,5.970149253731343
+3,B->A,feet,D0+,latence_s,3.316000000000031
+3,B->A,feet,D0+,acceptation_testee,21.12676056338028
+3,B->A,feet,D0+,acceptation_apprise,52.85714285714286
+3,B->A,feet,D0 bis,seuil,0.8056240180481272
+3,B->A,feet,D0 bis,acceptation_appris,14.285714285714285
+3,B->A,feet,D0 bis,juste,68.65671641791045
+3,B->A,feet,D0 bis,mauvais_cote,3.731343283582089
+3,B->A,feet,D0 bis,sans_reponse,27.611940298507463
+3,B->A,feet,D0 bis,latence_s,2.354000000000042
+3,B->A,feet,D0 bis,acceptation_testee,2.8169014084507045
+3,B->A,feet,D0 bis,acceptation_apprise,25.71428571428571
+3,B->A,feet,D0,juste_ideal,86.56716417910447
+3,B->A,feet,D1,seuil,0.2569525821372559
+3,B->A,feet,D1,acceptation_appris,14.084507042253522
+3,B->A,feet,D1,juste,86.56716417910447
+3,B->A,feet,D1,mauvais_cote,8.208955223880597
+3,B->A,feet,D1,sans_reponse,5.223880597014925
+3,B->A,feet,D1,latence_s,2.2860000000000014
+3,B->A,feet,D1,acceptation_testee,19.718309859154928
+3,B->A,feet,D1,acceptation_apprise,42.857142857142854
+3,B->A,feet,D1+,juste,87.31343283582089
+3,B->A,feet,D1+,mauvais_cote,7.462686567164178
+3,B->A,feet,D1+,sans_reponse,5.223880597014925
+3,B->A,feet,D1+,latence_s,3.280000000000001
+3,B->A,feet,D1+,acceptation_testee,19.718309859154928
+3,B->A,feet,D1+,acceptation_apprise,42.857142857142854
+3,B->A,feet,D1 bis,seuil,0.5494157245004264
+3,B->A,feet,D1 bis,acceptation_appris,14.285714285714285
+3,B->A,feet,D1 bis,juste,79.8507462686567
+3,B->A,feet,D1 bis,mauvais_cote,5.223880597014925
+3,B->A,feet,D1 bis,sans_reponse,14.925373134328357
+3,B->A,feet,D1 bis,latence_s,2.3479999999999563
+3,B->A,feet,D1 bis,acceptation_testee,1.4084507042253522
+3,B->A,feet,D1 bis,acceptation_apprise,20.0
+3,B->A,feet,D1,juste_ideal,87.31343283582089
+3,B->A,tongue,controle,negatifs_ajoutes,72.0
+3,B->A,tongue,D0,seuil,0.8056240180481272
+3,B->A,tongue,D0,acceptation_appris,14.285714285714285
+3,B->A,tongue,D0,juste,68.65671641791045
+3,B->A,tongue,D0,mauvais_cote,3.731343283582089
+3,B->A,tongue,D0,sans_reponse,27.611940298507463
+3,B->A,tongue,D0,latence_s,2.354000000000042
+3,B->A,tongue,D0,acceptation_testee,25.71428571428571
+3,B->A,tongue,D0,acceptation_apprise,2.8169014084507045
+3,B->A,tongue,D0+,juste,66.4179104477612
+3,B->A,tongue,D0+,mauvais_cote,5.970149253731343
+3,B->A,tongue,D0+,sans_reponse,27.611940298507463
+3,B->A,tongue,D0+,latence_s,3.352000000000089
+3,B->A,tongue,D0+,acceptation_testee,25.71428571428571
+3,B->A,tongue,D0+,acceptation_apprise,2.8169014084507045
+3,B->A,tongue,D0 bis,seuil,0.4694361490032406
+3,B->A,tongue,D0 bis,acceptation_appris,14.084507042253522
+3,B->A,tongue,D0 bis,juste,86.56716417910447
+3,B->A,tongue,D0 bis,mauvais_cote,7.462686567164178
+3,B->A,tongue,D0 bis,sans_reponse,5.970149253731343
+3,B->A,tongue,D0 bis,latence_s,2.323999999999984
+3,B->A,tongue,D0 bis,acceptation_testee,52.85714285714286
+3,B->A,tongue,D0 bis,acceptation_apprise,21.12676056338028
+3,B->A,tongue,D0,juste_ideal,63.43283582089553
+3,B->A,tongue,D1,seuil,0.7387339156138266
+3,B->A,tongue,D1,acceptation_appris,14.285714285714285
+3,B->A,tongue,D1,juste,69.40298507462687
+3,B->A,tongue,D1,mauvais_cote,4.477611940298507
+3,B->A,tongue,D1,sans_reponse,26.119402985074625
+3,B->A,tongue,D1,latence_s,2.34800000000007
+3,B->A,tongue,D1,acceptation_testee,22.857142857142858
+3,B->A,tongue,D1,acceptation_apprise,1.4084507042253522
+3,B->A,tongue,D1+,juste,68.65671641791045
+3,B->A,tongue,D1+,mauvais_cote,5.223880597014925
+3,B->A,tongue,D1+,sans_reponse,26.119402985074625
+3,B->A,tongue,D1+,latence_s,3.3460000000000036
+3,B->A,tongue,D1+,acceptation_testee,22.857142857142858
+3,B->A,tongue,D1+,acceptation_apprise,1.4084507042253522
+3,B->A,tongue,D1 bis,seuil,0.1894130396588739
+3,B->A,tongue,D1 bis,acceptation_appris,14.084507042253522
+3,B->A,tongue,D1 bis,juste,90.29850746268657
+3,B->A,tongue,D1 bis,mauvais_cote,8.208955223880597
+3,B->A,tongue,D1 bis,sans_reponse,1.4925373134328357
+3,B->A,tongue,D1 bis,latence_s,2.2800000000000864
+3,B->A,tongue,D1 bis,acceptation_testee,64.28571428571429
+3,B->A,tongue,D1 bis,acceptation_apprise,32.3943661971831
+3,B->A,tongue,D1,juste_ideal,69.40298507462687
+4,A->B,-,controle,ecart_banc9,0.0
+4,A->B,-,controle,juste_ideal_2classes,38.059701492537314
+4,A->B,feet,controle,negatifs_ajoutes,72.0
+4,A->B,feet,D0,seuil,0.8681075155773895
+4,A->B,feet,D0,acceptation_appris,13.846153846153847
+4,A->B,feet,D0,juste,38.059701492537314
+4,A->B,feet,D0,mauvais_cote,10.44776119402985
+4,A->B,feet,D0,sans_reponse,51.49253731343284
+4,A->B,feet,D0,latence_s,2.4400000000000546
+4,A->B,feet,D0,acceptation_testee,21.73913043478261
+4,A->B,feet,D0,acceptation_apprise,18.84057971014493
+4,A->B,feet,D0+,juste,32.83582089552239
+4,A->B,feet,D0+,mauvais_cote,15.671641791044777
+4,A->B,feet,D0+,sans_reponse,51.49253731343284
+4,A->B,feet,D0+,latence_s,3.4320000000000164
+4,A->B,feet,D0+,acceptation_testee,21.73913043478261
+4,A->B,feet,D0+,acceptation_apprise,18.84057971014493
+4,A->B,feet,D0 bis,seuil,0.8873391866320022
+4,A->B,feet,D0 bis,acceptation_appris,14.285714285714285
+4,A->B,feet,D0 bis,juste,34.32835820895522
+4,A->B,feet,D0 bis,mauvais_cote,7.462686567164178
+4,A->B,feet,D0 bis,sans_reponse,58.2089552238806
+4,A->B,feet,D0 bis,latence_s,2.440000000000026
+4,A->B,feet,D0 bis,acceptation_testee,14.492753623188406
+4,A->B,feet,D0 bis,acceptation_apprise,13.043478260869565
+4,A->B,feet,D0,juste_ideal,37.3134328358209
+4,A->B,feet,D1,seuil,0.7006063098273834
+4,A->B,feet,D1,acceptation_appris,13.846153846153847
+4,A->B,feet,D1,juste,52.23880597014925
+4,A->B,feet,D1,mauvais_cote,17.16417910447761
+4,A->B,feet,D1,sans_reponse,30.597014925373134
+4,A->B,feet,D1,latence_s,2.2860000000000014
+4,A->B,feet,D1,acceptation_testee,27.536231884057973
+4,A->B,feet,D1,acceptation_apprise,14.492753623188406
+4,A->B,feet,D1+,juste,52.23880597014925
+4,A->B,feet,D1+,mauvais_cote,17.16417910447761
+4,A->B,feet,D1+,sans_reponse,30.597014925373134
+4,A->B,feet,D1+,latence_s,3.2859999999999445
+4,A->B,feet,D1+,acceptation_testee,27.536231884057973
+4,A->B,feet,D1+,acceptation_apprise,14.492753623188406
+4,A->B,feet,D1 bis,seuil,0.7120471301959911
+4,A->B,feet,D1 bis,acceptation_appris,14.285714285714285
+4,A->B,feet,D1 bis,juste,51.49253731343284
+4,A->B,feet,D1 bis,mauvais_cote,16.417910447761194
+4,A->B,feet,D1 bis,sans_reponse,32.08955223880597
+4,A->B,feet,D1 bis,latence_s,2.2919999999999163
+4,A->B,feet,D1 bis,acceptation_testee,24.637681159420293
+4,A->B,feet,D1 bis,acceptation_apprise,13.043478260869565
+4,A->B,feet,D1,juste_ideal,48.507462686567166
+4,A->B,tongue,controle,negatifs_ajoutes,72.0
+4,A->B,tongue,D0,seuil,0.8873391866320022
+4,A->B,tongue,D0,acceptation_appris,14.285714285714285
+4,A->B,tongue,D0,juste,34.32835820895522
+4,A->B,tongue,D0,mauvais_cote,7.462686567164178
+4,A->B,tongue,D0,sans_reponse,58.2089552238806
+4,A->B,tongue,D0,latence_s,2.440000000000026
+4,A->B,tongue,D0,acceptation_testee,13.043478260869565
+4,A->B,tongue,D0,acceptation_apprise,14.492753623188406
+4,A->B,tongue,D0+,juste,29.1044776119403
+4,A->B,tongue,D0+,mauvais_cote,12.686567164179104
+4,A->B,tongue,D0+,sans_reponse,58.2089552238806
+4,A->B,tongue,D0+,latence_s,3.428000000000111
+4,A->B,tongue,D0+,acceptation_testee,13.043478260869565
+4,A->B,tongue,D0+,acceptation_apprise,14.492753623188406
+4,A->B,tongue,D0 bis,seuil,0.8681075155773895
+4,A->B,tongue,D0 bis,acceptation_appris,13.846153846153847
+4,A->B,tongue,D0 bis,juste,38.059701492537314
+4,A->B,tongue,D0 bis,mauvais_cote,10.44776119402985
+4,A->B,tongue,D0 bis,sans_reponse,51.49253731343284
+4,A->B,tongue,D0 bis,latence_s,2.4400000000000546
+4,A->B,tongue,D0 bis,acceptation_testee,18.84057971014493
+4,A->B,tongue,D0 bis,acceptation_apprise,21.73913043478261
+4,A->B,tongue,D0,juste_ideal,41.04477611940299
+4,A->B,tongue,D1,seuil,0.781333081423746
+4,A->B,tongue,D1,acceptation_appris,14.285714285714285
+4,A->B,tongue,D1,juste,49.25373134328358
+4,A->B,tongue,D1,mauvais_cote,13.432835820895523
+4,A->B,tongue,D1,sans_reponse,37.3134328358209
+4,A->B,tongue,D1,latence_s,2.279999999999859
+4,A->B,tongue,D1,acceptation_testee,10.144927536231885
+4,A->B,tongue,D1,acceptation_apprise,4.3478260869565215
+4,A->B,tongue,D1+,juste,47.01492537313433
+4,A->B,tongue,D1+,mauvais_cote,15.671641791044777
+4,A->B,tongue,D1+,sans_reponse,37.3134328358209
+4,A->B,tongue,D1+,latence_s,3.2799999999999727
+4,A->B,tongue,D1+,acceptation_testee,10.144927536231885
+4,A->B,tongue,D1+,acceptation_apprise,4.3478260869565215
+4,A->B,tongue,D1 bis,seuil,0.6798474098788851
+4,A->B,tongue,D1 bis,acceptation_appris,13.846153846153847
+4,A->B,tongue,D1 bis,juste,61.19402985074627
+4,A->B,tongue,D1 bis,mauvais_cote,18.65671641791045
+4,A->B,tongue,D1 bis,sans_reponse,20.149253731343283
+4,A->B,tongue,D1 bis,latence_s,2.2799999999999727
+4,A->B,tongue,D1 bis,acceptation_testee,21.73913043478261
+4,A->B,tongue,D1 bis,acceptation_apprise,10.144927536231885
+4,A->B,tongue,D1,juste_ideal,58.95522388059702
+4,B->A,-,controle,ecart_banc9,0.0
+4,B->A,-,controle,juste_ideal_2classes,33.582089552238806
+4,B->A,feet,controle,negatifs_ajoutes,72.0
+4,B->A,feet,D0,seuil,0.7873303193734921
+4,B->A,feet,D0,acceptation_appris,14.492753623188406
+4,B->A,feet,D0,juste,34.32835820895522
+4,B->A,feet,D0,mauvais_cote,12.686567164179104
+4,B->A,feet,D0,sans_reponse,52.98507462686567
+4,B->A,feet,D0,latence_s,2.2979999999999734
+4,B->A,feet,D0,acceptation_testee,15.384615384615385
+4,B->A,feet,D0,acceptation_apprise,27.142857142857142
+4,B->A,feet,D0+,juste,33.582089552238806
+4,B->A,feet,D0+,mauvais_cote,13.432835820895523
+4,B->A,feet,D0+,sans_reponse,52.98507462686567
+4,B->A,feet,D0+,latence_s,3.315999999999974
+4,B->A,feet,D0+,acceptation_testee,15.384615384615385
+4,B->A,feet,D0+,acceptation_apprise,27.142857142857142
+4,B->A,feet,D0 bis,seuil,0.7524223113341958
+4,B->A,feet,D0 bis,acceptation_appris,14.492753623188406
+4,B->A,feet,D0 bis,juste,38.80597014925373
+4,B->A,feet,D0 bis,mauvais_cote,13.432835820895523
+4,B->A,feet,D0 bis,sans_reponse,47.76119402985074
+4,B->A,feet,D0 bis,latence_s,2.319999999999993
+4,B->A,feet,D0 bis,acceptation_testee,23.076923076923077
+4,B->A,feet,D0 bis,acceptation_apprise,32.857142857142854
+4,B->A,feet,D0,juste_ideal,38.059701492537314
+4,B->A,feet,D1,seuil,0.529515375874353
+4,B->A,feet,D1,acceptation_appris,14.492753623188406
+4,B->A,feet,D1,juste,44.776119402985074
+4,B->A,feet,D1,mauvais_cote,20.149253731343283
+4,B->A,feet,D1,sans_reponse,35.07462686567165
+4,B->A,feet,D1,latence_s,2.2639999999998963
+4,B->A,feet,D1,acceptation_testee,15.384615384615385
+4,B->A,feet,D1,acceptation_apprise,28.57142857142857
+4,B->A,feet,D1+,juste,43.28358208955223
+4,B->A,feet,D1+,mauvais_cote,21.641791044776117
+4,B->A,feet,D1+,sans_reponse,35.07462686567165
+4,B->A,feet,D1+,latence_s,3.2799999999999727
+4,B->A,feet,D1+,acceptation_testee,15.384615384615385
+4,B->A,feet,D1+,acceptation_apprise,28.57142857142857
+4,B->A,feet,D1 bis,seuil,0.4852917734057802
+4,B->A,feet,D1 bis,acceptation_appris,14.492753623188406
+4,B->A,feet,D1 bis,juste,45.52238805970149
+4,B->A,feet,D1 bis,mauvais_cote,20.149253731343283
+4,B->A,feet,D1 bis,sans_reponse,34.32835820895522
+4,B->A,feet,D1 bis,latence_s,2.231999999999971
+4,B->A,feet,D1 bis,acceptation_testee,16.923076923076923
+4,B->A,feet,D1 bis,acceptation_apprise,31.428571428571427
+4,B->A,feet,D1,juste_ideal,52.23880597014925
+4,B->A,tongue,controle,negatifs_ajoutes,72.0
+4,B->A,tongue,D0,seuil,0.7524223113341958
+4,B->A,tongue,D0,acceptation_appris,14.492753623188406
+4,B->A,tongue,D0,juste,38.80597014925373
+4,B->A,tongue,D0,mauvais_cote,13.432835820895523
+4,B->A,tongue,D0,sans_reponse,47.76119402985074
+4,B->A,tongue,D0,latence_s,2.319999999999993
+4,B->A,tongue,D0,acceptation_testee,32.857142857142854
+4,B->A,tongue,D0,acceptation_apprise,23.076923076923077
+4,B->A,tongue,D0+,juste,36.56716417910448
+4,B->A,tongue,D0+,mauvais_cote,15.671641791044777
+4,B->A,tongue,D0+,sans_reponse,47.76119402985074
+4,B->A,tongue,D0+,latence_s,3.324000000000069
+4,B->A,tongue,D0+,acceptation_testee,32.857142857142854
+4,B->A,tongue,D0+,acceptation_apprise,23.076923076923077
+4,B->A,tongue,D0 bis,seuil,0.7873303193734921
+4,B->A,tongue,D0 bis,acceptation_appris,14.492753623188406
+4,B->A,tongue,D0 bis,juste,34.32835820895522
+4,B->A,tongue,D0 bis,mauvais_cote,12.686567164179104
+4,B->A,tongue,D0 bis,sans_reponse,52.98507462686567
+4,B->A,tongue,D0 bis,latence_s,2.2979999999999734
+4,B->A,tongue,D0 bis,acceptation_testee,27.142857142857142
+4,B->A,tongue,D0 bis,acceptation_apprise,15.384615384615385
+4,B->A,tongue,D0,juste_ideal,30.597014925373134
+4,B->A,tongue,D1,seuil,0.5267931025389262
+4,B->A,tongue,D1,acceptation_appris,14.492753623188406
+4,B->A,tongue,D1,juste,44.776119402985074
+4,B->A,tongue,D1,mauvais_cote,22.388059701492537
+4,B->A,tongue,D1,sans_reponse,32.83582089552239
+4,B->A,tongue,D1,latence_s,2.223999999999819
+4,B->A,tongue,D1,acceptation_testee,37.142857142857146
+4,B->A,tongue,D1,acceptation_apprise,16.923076923076923
+4,B->A,tongue,D1+,juste,44.776119402985074
+4,B->A,tongue,D1+,mauvais_cote,22.388059701492537
+4,B->A,tongue,D1+,sans_reponse,32.83582089552239
+4,B->A,tongue,D1+,latence_s,3.227999999999952
+4,B->A,tongue,D1+,acceptation_testee,37.142857142857146
+4,B->A,tongue,D1+,acceptation_apprise,16.923076923076923
+4,B->A,tongue,D1 bis,seuil,0.47084839536185125
+4,B->A,tongue,D1 bis,acceptation_appris,14.492753623188406
+4,B->A,tongue,D1 bis,juste,47.76119402985074
+4,B->A,tongue,D1 bis,mauvais_cote,23.134328358208954
+4,B->A,tongue,D1 bis,sans_reponse,29.1044776119403
+4,B->A,tongue,D1 bis,latence_s,2.223999999999819
+4,B->A,tongue,D1 bis,acceptation_testee,48.57142857142857
+4,B->A,tongue,D1 bis,acceptation_apprise,16.923076923076923
+4,B->A,tongue,D1,juste_ideal,39.55223880597015
+5,A->B,-,controle,ecart_banc9,0.0
+5,A->B,-,controle,juste_ideal_2classes,32.08955223880597
+5,A->B,feet,controle,negatifs_ajoutes,72.0
+5,A->B,feet,D0,seuil,0.8336068876750748
+5,A->B,feet,D0,acceptation_appris,14.084507042253522
+5,A->B,feet,D0,juste,14.17910447761194
+5,A->B,feet,D0,mauvais_cote,6.7164179104477615
+5,A->B,feet,D0,sans_reponse,79.1044776119403
+5,A->B,feet,D0,latence_s,2.352000000000089
+5,A->B,feet,D0,acceptation_testee,9.859154929577464
+5,A->B,feet,D0,acceptation_apprise,4.285714285714286
+5,A->B,feet,D0+,juste,9.701492537313433
+5,A->B,feet,D0+,mauvais_cote,11.194029850746269
+5,A->B,feet,D0+,sans_reponse,79.1044776119403
+5,A->B,feet,D0+,latence_s,3.1720000000000255
+5,A->B,feet,D0+,acceptation_testee,9.859154929577464
+5,A->B,feet,D0+,acceptation_apprise,4.285714285714286
+5,A->B,feet,D0 bis,seuil,0.7610744404474836
+5,A->B,feet,D0 bis,acceptation_appris,14.285714285714285
+5,A->B,feet,D0 bis,juste,23.88059701492537
+5,A->B,feet,D0 bis,mauvais_cote,8.955223880597014
+5,A->B,feet,D0 bis,sans_reponse,67.16417910447761
+5,A->B,feet,D0 bis,latence_s,2.3559999999999945
+5,A->B,feet,D0 bis,acceptation_testee,19.718309859154928
+5,A->B,feet,D0 bis,acceptation_apprise,7.142857142857142
+5,A->B,feet,D0,juste_ideal,26.119402985074625
+5,A->B,feet,D1,seuil,0.7685866034580795
+5,A->B,feet,D1,acceptation_appris,14.084507042253522
+5,A->B,feet,D1,juste,16.417910447761194
+5,A->B,feet,D1,mauvais_cote,8.208955223880597
+5,A->B,feet,D1,sans_reponse,75.3731343283582
+5,A->B,feet,D1,latence_s,2.316000000000045
+5,A->B,feet,D1,acceptation_testee,9.859154929577464
+5,A->B,feet,D1,acceptation_apprise,2.857142857142857
+5,A->B,feet,D1+,juste,11.194029850746269
+5,A->B,feet,D1+,mauvais_cote,13.432835820895523
+5,A->B,feet,D1+,sans_reponse,75.3731343283582
+5,A->B,feet,D1+,latence_s,3.231999999999971
+5,A->B,feet,D1+,acceptation_testee,9.859154929577464
+5,A->B,feet,D1+,acceptation_apprise,2.857142857142857
+5,A->B,feet,D1 bis,seuil,0.7289255009822526
+5,A->B,feet,D1 bis,acceptation_appris,14.285714285714285
+5,A->B,feet,D1 bis,juste,22.388059701492537
+5,A->B,feet,D1 bis,mauvais_cote,8.955223880597014
+5,A->B,feet,D1 bis,sans_reponse,68.65671641791045
+5,A->B,feet,D1 bis,latence_s,2.354000000000042
+5,A->B,feet,D1 bis,acceptation_testee,12.676056338028168
+5,A->B,feet,D1 bis,acceptation_apprise,5.714285714285714
+5,A->B,feet,D1,juste_ideal,35.82089552238806
+5,A->B,tongue,controle,negatifs_ajoutes,72.0
+5,A->B,tongue,D0,seuil,0.7610744404474836
+5,A->B,tongue,D0,acceptation_appris,14.285714285714285
+5,A->B,tongue,D0,juste,23.88059701492537
+5,A->B,tongue,D0,mauvais_cote,8.955223880597014
+5,A->B,tongue,D0,sans_reponse,67.16417910447761
+5,A->B,tongue,D0,latence_s,2.3559999999999945
+5,A->B,tongue,D0,acceptation_testee,7.142857142857142
+5,A->B,tongue,D0,acceptation_apprise,19.718309859154928
+5,A->B,tongue,D0+,juste,17.91044776119403
+5,A->B,tongue,D0+,mauvais_cote,14.925373134328357
+5,A->B,tongue,D0+,sans_reponse,67.16417910447761
+5,A->B,tongue,D0+,latence_s,3.2980000000000587
+5,A->B,tongue,D0+,acceptation_testee,7.142857142857142
+5,A->B,tongue,D0+,acceptation_apprise,19.718309859154928
+5,A->B,tongue,D0 bis,seuil,0.8336068876750748
+5,A->B,tongue,D0 bis,acceptation_appris,14.084507042253522
+5,A->B,tongue,D0 bis,juste,14.17910447761194
+5,A->B,tongue,D0 bis,mauvais_cote,6.7164179104477615
+5,A->B,tongue,D0 bis,sans_reponse,79.1044776119403
+5,A->B,tongue,D0 bis,latence_s,2.352000000000089
+5,A->B,tongue,D0 bis,acceptation_testee,4.285714285714286
+5,A->B,tongue,D0 bis,acceptation_apprise,9.859154929577464
+5,A->B,tongue,D0,juste_ideal,33.582089552238806
+5,A->B,tongue,D1,seuil,0.6903924530321518
+5,A->B,tongue,D1,acceptation_appris,14.285714285714285
+5,A->B,tongue,D1,juste,21.641791044776117
+5,A->B,tongue,D1,mauvais_cote,12.686567164179104
+5,A->B,tongue,D1,sans_reponse,65.67164179104478
+5,A->B,tongue,D1,latence_s,2.372000000000014
+5,A->B,tongue,D1,acceptation_testee,11.428571428571429
+5,A->B,tongue,D1,acceptation_apprise,8.450704225352112
+5,A->B,tongue,D1+,juste,18.65671641791045
+5,A->B,tongue,D1+,mauvais_cote,15.671641791044777
+5,A->B,tongue,D1+,sans_reponse,65.67164179104478
+5,A->B,tongue,D1+,latence_s,3.3559999999999945
+5,A->B,tongue,D1+,acceptation_testee,11.428571428571429
+5,A->B,tongue,D1+,acceptation_apprise,8.450704225352112
+5,A->B,tongue,D1 bis,seuil,0.7028377838748344
+5,A->B,tongue,D1 bis,acceptation_appris,14.084507042253522
+5,A->B,tongue,D1 bis,juste,21.641791044776117
+5,A->B,tongue,D1 bis,mauvais_cote,11.940298507462686
+5,A->B,tongue,D1 bis,sans_reponse,66.4179104477612
+5,A->B,tongue,D1 bis,latence_s,2.372000000000014
+5,A->B,tongue,D1 bis,acceptation_testee,8.571428571428571
+5,A->B,tongue,D1 bis,acceptation_apprise,8.450704225352112
+5,A->B,tongue,D1,juste_ideal,38.80597014925373
+5,B->A,-,controle,ecart_banc9,0.0
+5,B->A,-,controle,juste_ideal_2classes,20.149253731343283
+5,B->A,feet,controle,negatifs_ajoutes,72.0
+5,B->A,feet,D0,seuil,0.813687597484209
+5,B->A,feet,D0,acceptation_appris,14.084507042253522
+5,B->A,feet,D0,juste,17.16417910447761
+5,B->A,feet,D0,mauvais_cote,8.955223880597014
+5,B->A,feet,D0,sans_reponse,73.88059701492537
+5,B->A,feet,D0,latence_s,2.344000000000051
+5,B->A,feet,D0,acceptation_testee,19.718309859154928
+5,B->A,feet,D0,acceptation_apprise,12.857142857142856
+5,B->A,feet,D0+,juste,17.16417910447761
+5,B->A,feet,D0+,mauvais_cote,8.955223880597014
+5,B->A,feet,D0+,sans_reponse,73.88059701492537
+5,B->A,feet,D0+,latence_s,3.2799999999999727
+5,B->A,feet,D0+,acceptation_testee,19.718309859154928
+5,B->A,feet,D0+,acceptation_apprise,12.857142857142856
+5,B->A,feet,D0 bis,seuil,0.7595916585923548
+5,B->A,feet,D0 bis,acceptation_appris,14.285714285714285
+5,B->A,feet,D0 bis,juste,30.597014925373134
+5,B->A,feet,D0 bis,mauvais_cote,12.686567164179104
+5,B->A,feet,D0 bis,sans_reponse,56.71641791044776
+5,B->A,feet,D0 bis,latence_s,2.316000000000031
+5,B->A,feet,D0 bis,acceptation_testee,36.61971830985916
+5,B->A,feet,D0 bis,acceptation_apprise,22.857142857142858
+5,B->A,feet,D0,juste_ideal,17.16417910447761
+5,B->A,feet,D1,seuil,0.7710246096874444
+5,B->A,feet,D1,acceptation_appris,14.084507042253522
+5,B->A,feet,D1,juste,23.88059701492537
+5,B->A,feet,D1,mauvais_cote,13.432835820895523
+5,B->A,feet,D1,sans_reponse,62.68656716417911
+5,B->A,feet,D1,latence_s,2.353999999999928
+5,B->A,feet,D1,acceptation_testee,16.901408450704224
+5,B->A,feet,D1,acceptation_apprise,12.857142857142856
+5,B->A,feet,D1+,juste,23.134328358208954
+5,B->A,feet,D1+,mauvais_cote,14.17910447761194
+5,B->A,feet,D1+,sans_reponse,62.68656716417911
+5,B->A,feet,D1+,latence_s,3.344000000000051
+5,B->A,feet,D1+,acceptation_testee,16.901408450704224
+5,B->A,feet,D1+,acceptation_apprise,12.857142857142856
+5,B->A,feet,D1 bis,seuil,0.6464873565353538
+5,B->A,feet,D1 bis,acceptation_appris,14.285714285714285
+5,B->A,feet,D1 bis,juste,50.74626865671642
+5,B->A,feet,D1 bis,mauvais_cote,18.65671641791045
+5,B->A,feet,D1 bis,sans_reponse,30.597014925373134
+5,B->A,feet,D1 bis,latence_s,2.279999999999987
+5,B->A,feet,D1 bis,acceptation_testee,45.07042253521127
+5,B->A,feet,D1 bis,acceptation_apprise,28.57142857142857
+5,B->A,feet,D1,juste_ideal,32.08955223880597
+5,B->A,tongue,controle,negatifs_ajoutes,72.0
+5,B->A,tongue,D0,seuil,0.7595916585923548
+5,B->A,tongue,D0,acceptation_appris,14.285714285714285
+5,B->A,tongue,D0,juste,30.597014925373134
+5,B->A,tongue,D0,mauvais_cote,12.686567164179104
+5,B->A,tongue,D0,sans_reponse,56.71641791044776
+5,B->A,tongue,D0,latence_s,2.316000000000031
+5,B->A,tongue,D0,acceptation_testee,22.857142857142858
+5,B->A,tongue,D0,acceptation_apprise,36.61971830985916
+5,B->A,tongue,D0+,juste,29.1044776119403
+5,B->A,tongue,D0+,mauvais_cote,14.17910447761194
+5,B->A,tongue,D0+,sans_reponse,56.71641791044776
+5,B->A,tongue,D0+,latence_s,3.231999999999971
+5,B->A,tongue,D0+,acceptation_testee,22.857142857142858
+5,B->A,tongue,D0+,acceptation_apprise,36.61971830985916
+5,B->A,tongue,D0 bis,seuil,0.813687597484209
+5,B->A,tongue,D0 bis,acceptation_appris,14.084507042253522
+5,B->A,tongue,D0 bis,juste,17.16417910447761
+5,B->A,tongue,D0 bis,mauvais_cote,8.955223880597014
+5,B->A,tongue,D0 bis,sans_reponse,73.88059701492537
+5,B->A,tongue,D0 bis,latence_s,2.344000000000051
+5,B->A,tongue,D0 bis,acceptation_testee,12.857142857142856
+5,B->A,tongue,D0 bis,acceptation_apprise,19.718309859154928
+5,B->A,tongue,D0,juste_ideal,23.134328358208954
+5,B->A,tongue,D1,seuil,0.7262897036100381
+5,B->A,tongue,D1,acceptation_appris,14.285714285714285
+5,B->A,tongue,D1,juste,35.07462686567165
+5,B->A,tongue,D1,mauvais_cote,16.417910447761194
+5,B->A,tongue,D1,sans_reponse,48.507462686567166
+5,B->A,tongue,D1,latence_s,2.2439999999999145
+5,B->A,tongue,D1,acceptation_testee,20.0
+5,B->A,tongue,D1,acceptation_apprise,19.718309859154928
+5,B->A,tongue,D1+,juste,35.82089552238806
+5,B->A,tongue,D1+,mauvais_cote,15.671641791044777
+5,B->A,tongue,D1+,sans_reponse,48.507462686567166
+5,B->A,tongue,D1+,latence_s,3.263999999999953
+5,B->A,tongue,D1+,acceptation_testee,20.0
+5,B->A,tongue,D1+,acceptation_apprise,19.718309859154928
+5,B->A,tongue,D1 bis,seuil,0.6727246122550419
+5,B->A,tongue,D1 bis,acceptation_appris,14.084507042253522
+5,B->A,tongue,D1 bis,juste,41.7910447761194
+5,B->A,tongue,D1 bis,mauvais_cote,18.65671641791045
+5,B->A,tongue,D1 bis,sans_reponse,39.55223880597015
+5,B->A,tongue,D1 bis,latence_s,2.2439999999999145
+5,B->A,tongue,D1 bis,acceptation_testee,30.0
+5,B->A,tongue,D1 bis,acceptation_apprise,23.943661971830984
+5,B->A,tongue,D1,juste_ideal,35.82089552238806
+6,A->B,-,controle,ecart_banc9,0.0
+6,A->B,-,controle,juste_ideal_2classes,22.388059701492537
+6,A->B,feet,controle,negatifs_ajoutes,72.0
+6,A->B,feet,D0,seuil,0.889960752470581
+6,A->B,feet,D0,acceptation_appris,13.636363636363635
+6,A->B,feet,D0,juste,18.65671641791045
+6,A->B,feet,D0,mauvais_cote,9.701492537313433
+6,A->B,feet,D0,sans_reponse,71.64179104477611
+6,A->B,feet,D0,latence_s,2.428000000000111
+6,A->B,feet,D0,acceptation_testee,12.676056338028168
+6,A->B,feet,D0,acceptation_apprise,14.285714285714285
+6,A->B,feet,D0+,juste,17.91044776119403
+6,A->B,feet,D0+,mauvais_cote,10.44776119402985
+6,A->B,feet,D0+,sans_reponse,71.64179104477611
+6,A->B,feet,D0+,latence_s,3.400000000000034
+6,A->B,feet,D0+,acceptation_testee,12.676056338028168
+6,A->B,feet,D0+,acceptation_apprise,14.285714285714285
+6,A->B,feet,D0 bis,seuil,0.8661430831185679
+6,A->B,feet,D0 bis,acceptation_appris,14.0625
+6,A->B,feet,D0 bis,juste,21.641791044776117
+6,A->B,feet,D0 bis,mauvais_cote,12.686567164179104
+6,A->B,feet,D0 bis,sans_reponse,65.67164179104478
+6,A->B,feet,D0 bis,latence_s,2.2800000000000864
+6,A->B,feet,D0 bis,acceptation_testee,16.901408450704224
+6,A->B,feet,D0 bis,acceptation_apprise,15.714285714285714
+6,A->B,feet,D0,juste_ideal,21.641791044776117
+6,A->B,feet,D1,seuil,0.8401850759270322
+6,A->B,feet,D1,acceptation_appris,13.636363636363635
+6,A->B,feet,D1,juste,21.641791044776117
+6,A->B,feet,D1,mauvais_cote,9.701492537313433
+6,A->B,feet,D1,sans_reponse,68.65671641791045
+6,A->B,feet,D1,latence_s,2.428000000000111
+6,A->B,feet,D1,acceptation_testee,22.535211267605636
+6,A->B,feet,D1,acceptation_apprise,12.857142857142856
+6,A->B,feet,D1+,juste,19.402985074626866
+6,A->B,feet,D1+,mauvais_cote,11.940298507462686
+6,A->B,feet,D1+,sans_reponse,68.65671641791045
+6,A->B,feet,D1+,latence_s,3.36200000000008
+6,A->B,feet,D1+,acceptation_testee,22.535211267605636
+6,A->B,feet,D1+,acceptation_apprise,12.857142857142856
+6,A->B,feet,D1 bis,seuil,0.6797362347635091
+6,A->B,feet,D1 bis,acceptation_appris,14.0625
+6,A->B,feet,D1 bis,juste,33.582089552238806
+6,A->B,feet,D1 bis,mauvais_cote,19.402985074626866
+6,A->B,feet,D1 bis,sans_reponse,47.01492537313433
+6,A->B,feet,D1 bis,latence_s,2.2919999999999163
+6,A->B,feet,D1 bis,acceptation_testee,43.66197183098591
+6,A->B,feet,D1 bis,acceptation_apprise,27.142857142857142
+6,A->B,feet,D1,juste_ideal,20.149253731343283
+6,A->B,tongue,controle,negatifs_ajoutes,72.0
+6,A->B,tongue,D0,seuil,0.8661430831185679
+6,A->B,tongue,D0,acceptation_appris,14.0625
+6,A->B,tongue,D0,juste,21.641791044776117
+6,A->B,tongue,D0,mauvais_cote,12.686567164179104
+6,A->B,tongue,D0,sans_reponse,65.67164179104478
+6,A->B,tongue,D0,latence_s,2.2800000000000864
+6,A->B,tongue,D0,acceptation_testee,15.714285714285714
+6,A->B,tongue,D0,acceptation_apprise,16.901408450704224
+6,A->B,tongue,D0+,juste,21.641791044776117
+6,A->B,tongue,D0+,mauvais_cote,12.686567164179104
+6,A->B,tongue,D0+,sans_reponse,65.67164179104478
+6,A->B,tongue,D0+,latence_s,3.316000000000031
+6,A->B,tongue,D0+,acceptation_testee,15.714285714285714
+6,A->B,tongue,D0+,acceptation_apprise,16.901408450704224
+6,A->B,tongue,D0 bis,seuil,0.889960752470581
+6,A->B,tongue,D0 bis,acceptation_appris,13.636363636363635
+6,A->B,tongue,D0 bis,juste,18.65671641791045
+6,A->B,tongue,D0 bis,mauvais_cote,9.701492537313433
+6,A->B,tongue,D0 bis,sans_reponse,71.64179104477611
+6,A->B,tongue,D0 bis,latence_s,2.428000000000111
+6,A->B,tongue,D0 bis,acceptation_testee,14.285714285714285
+6,A->B,tongue,D0 bis,acceptation_apprise,12.676056338028168
+6,A->B,tongue,D0,juste_ideal,27.611940298507463
+6,A->B,tongue,D1,seuil,0.8006949836109858
+6,A->B,tongue,D1,acceptation_appris,14.0625
+6,A->B,tongue,D1,juste,20.149253731343283
+6,A->B,tongue,D1,mauvais_cote,13.432835820895523
+6,A->B,tongue,D1,sans_reponse,66.4179104477612
+6,A->B,tongue,D1,latence_s,2.352000000000004
+6,A->B,tongue,D1,acceptation_testee,18.571428571428573
+6,A->B,tongue,D1,acceptation_apprise,12.676056338028168
+6,A->B,tongue,D1+,juste,18.65671641791045
+6,A->B,tongue,D1+,mauvais_cote,14.925373134328357
+6,A->B,tongue,D1+,sans_reponse,66.4179104477612
+6,A->B,tongue,D1+,latence_s,3.352000000000089
+6,A->B,tongue,D1+,acceptation_testee,18.571428571428573
+6,A->B,tongue,D1+,acceptation_apprise,12.676056338028168
+6,A->B,tongue,D1 bis,seuil,0.7644082361446652
+6,A->B,tongue,D1 bis,acceptation_appris,13.636363636363635
+6,A->B,tongue,D1 bis,juste,24.62686567164179
+6,A->B,tongue,D1 bis,mauvais_cote,14.925373134328357
+6,A->B,tongue,D1 bis,sans_reponse,60.447761194029844
+6,A->B,tongue,D1 bis,latence_s,2.316000000000031
+6,A->B,tongue,D1 bis,acceptation_testee,21.428571428571427
+6,A->B,tongue,D1 bis,acceptation_apprise,18.30985915492958
+6,A->B,tongue,D1,juste_ideal,24.62686567164179
+6,B->A,-,controle,ecart_banc9,0.0
+6,B->A,-,controle,juste_ideal_2classes,28.35820895522388
+6,B->A,feet,controle,negatifs_ajoutes,72.0
+6,B->A,feet,D0,seuil,0.8655439146109166
+6,B->A,feet,D0,acceptation_appris,14.084507042253522
+6,B->A,feet,D0,juste,20.149253731343283
+6,B->A,feet,D0,mauvais_cote,8.955223880597014
+6,B->A,feet,D0,sans_reponse,70.8955223880597
+6,B->A,feet,D0,latence_s,2.428000000000111
+6,B->A,feet,D0,acceptation_testee,18.181818181818183
+6,B->A,feet,D0,acceptation_apprise,6.25
+6,B->A,feet,D0+,juste,23.88059701492537
+6,B->A,feet,D0+,mauvais_cote,5.223880597014925
+6,B->A,feet,D0+,sans_reponse,70.8955223880597
+6,B->A,feet,D0+,latence_s,3.438000000000045
+6,B->A,feet,D0+,acceptation_testee,18.181818181818183
+6,B->A,feet,D0+,acceptation_apprise,6.25
+6,B->A,feet,D0 bis,seuil,0.8432446489250305
+6,B->A,feet,D0 bis,acceptation_appris,14.285714285714285
+6,B->A,feet,D0 bis,juste,23.134328358208954
+6,B->A,feet,D0 bis,mauvais_cote,10.44776119402985
+6,B->A,feet,D0 bis,sans_reponse,66.4179104477612
+6,B->A,feet,D0 bis,latence_s,2.348000000000013
+6,B->A,feet,D0 bis,acceptation_testee,21.21212121212121
+6,B->A,feet,D0 bis,acceptation_apprise,6.25
+6,B->A,feet,D0,juste_ideal,22.388059701492537
+6,B->A,feet,D1,seuil,0.862243795079935
+6,B->A,feet,D1,acceptation_appris,14.084507042253522
+6,B->A,feet,D1,juste,16.417910447761194
+6,B->A,feet,D1,mauvais_cote,4.477611940298507
+6,B->A,feet,D1,sans_reponse,79.1044776119403
+6,B->A,feet,D1,latence_s,2.4400000000000546
+6,B->A,feet,D1,acceptation_testee,16.666666666666664
+6,B->A,feet,D1,acceptation_apprise,4.6875
+6,B->A,feet,D1+,juste,18.65671641791045
+6,B->A,feet,D1+,mauvais_cote,2.2388059701492535
+6,B->A,feet,D1+,sans_reponse,79.1044776119403
+6,B->A,feet,D1+,latence_s,3.4480000000000928
+6,B->A,feet,D1+,acceptation_testee,16.666666666666664
+6,B->A,feet,D1+,acceptation_apprise,4.6875
+6,B->A,feet,D1 bis,seuil,0.709944733527469
+6,B->A,feet,D1 bis,acceptation_appris,14.285714285714285
+6,B->A,feet,D1 bis,juste,37.3134328358209
+6,B->A,feet,D1 bis,mauvais_cote,10.44776119402985
+6,B->A,feet,D1 bis,sans_reponse,52.23880597014925
+6,B->A,feet,D1 bis,latence_s,2.356000000000023
+6,B->A,feet,D1 bis,acceptation_testee,30.303030303030305
+6,B->A,feet,D1 bis,acceptation_apprise,12.5
+6,B->A,feet,D1,juste_ideal,29.1044776119403
+6,B->A,tongue,controle,negatifs_ajoutes,72.0
+6,B->A,tongue,D0,seuil,0.8432446489250305
+6,B->A,tongue,D0,acceptation_appris,14.285714285714285
+6,B->A,tongue,D0,juste,23.134328358208954
+6,B->A,tongue,D0,mauvais_cote,10.44776119402985
+6,B->A,tongue,D0,sans_reponse,66.4179104477612
+6,B->A,tongue,D0,latence_s,2.348000000000013
+6,B->A,tongue,D0,acceptation_testee,6.25
+6,B->A,tongue,D0,acceptation_apprise,21.21212121212121
+6,B->A,tongue,D0+,juste,26.865671641791046
+6,B->A,tongue,D0+,mauvais_cote,6.7164179104477615
+6,B->A,tongue,D0+,sans_reponse,66.4179104477612
+6,B->A,tongue,D0+,latence_s,3.3599999999999284
+6,B->A,tongue,D0+,acceptation_testee,6.25
+6,B->A,tongue,D0+,acceptation_apprise,21.21212121212121
+6,B->A,tongue,D0 bis,seuil,0.8655439146109166
+6,B->A,tongue,D0 bis,acceptation_appris,14.084507042253522
+6,B->A,tongue,D0 bis,juste,20.149253731343283
+6,B->A,tongue,D0 bis,mauvais_cote,8.955223880597014
+6,B->A,tongue,D0 bis,sans_reponse,70.8955223880597
+6,B->A,tongue,D0 bis,latence_s,2.428000000000111
+6,B->A,tongue,D0 bis,acceptation_testee,6.25
+6,B->A,tongue,D0 bis,acceptation_apprise,18.181818181818183
+6,B->A,tongue,D0,juste_ideal,32.08955223880597
+6,B->A,tongue,D1,seuil,0.7672201476223426
+6,B->A,tongue,D1,acceptation_appris,14.285714285714285
+6,B->A,tongue,D1,juste,23.134328358208954
+6,B->A,tongue,D1,mauvais_cote,6.7164179104477615
+6,B->A,tongue,D1,sans_reponse,70.1492537313433
+6,B->A,tongue,D1,latence_s,2.3759999999999764
+6,B->A,tongue,D1,acceptation_testee,10.9375
+6,B->A,tongue,D1,acceptation_apprise,15.151515151515152
+6,B->A,tongue,D1+,juste,25.37313432835821
+6,B->A,tongue,D1+,mauvais_cote,4.477611940298507
+6,B->A,tongue,D1+,sans_reponse,70.1492537313433
+6,B->A,tongue,D1+,latence_s,3.4360000000000355
+6,B->A,tongue,D1+,acceptation_testee,10.9375
+6,B->A,tongue,D1+,acceptation_apprise,15.151515151515152
+6,B->A,tongue,D1 bis,seuil,0.7658744792181692
+6,B->A,tongue,D1 bis,acceptation_appris,14.084507042253522
+6,B->A,tongue,D1 bis,juste,23.88059701492537
+6,B->A,tongue,D1 bis,mauvais_cote,6.7164179104477615
+6,B->A,tongue,D1 bis,sans_reponse,69.40298507462687
+6,B->A,tongue,D1 bis,latence_s,2.406000000000006
+6,B->A,tongue,D1 bis,acceptation_testee,10.9375
+6,B->A,tongue,D1 bis,acceptation_apprise,16.666666666666664
+6,B->A,tongue,D1,juste_ideal,39.55223880597015
+7,A->B,-,controle,ecart_banc9,0.0
+7,A->B,-,controle,juste_ideal_2classes,71.64179104477611
+7,A->B,feet,controle,negatifs_ajoutes,72.0
+7,A->B,feet,D0,seuil,0.4788090837005727
+7,A->B,feet,D0,acceptation_appris,14.084507042253522
+7,A->B,feet,D0,juste,71.64179104477611
+7,A->B,feet,D0,mauvais_cote,27.611940298507463
+7,A->B,feet,D0,sans_reponse,0.7462686567164178
+7,A->B,feet,D0,latence_s,2.2799999999999727
+7,A->B,feet,D0,acceptation_testee,25.352112676056336
+7,A->B,feet,D0,acceptation_apprise,41.42857142857143
+7,A->B,feet,D0+,juste,77.61194029850746
+7,A->B,feet,D0+,mauvais_cote,21.641791044776117
+7,A->B,feet,D0+,sans_reponse,0.7462686567164178
+7,A->B,feet,D0+,latence_s,3.24799999999982
+7,A->B,feet,D0+,acceptation_testee,25.352112676056336
+7,A->B,feet,D0+,acceptation_apprise,41.42857142857143
+7,A->B,feet,D0 bis,seuil,0.6834676048757601
+7,A->B,feet,D0 bis,acceptation_appris,14.285714285714285
+7,A->B,feet,D0 bis,juste,71.64179104477611
+7,A->B,feet,D0 bis,mauvais_cote,27.611940298507463
+7,A->B,feet,D0 bis,sans_reponse,0.7462686567164178
+7,A->B,feet,D0 bis,latence_s,2.2919999999999163
+7,A->B,feet,D0 bis,acceptation_testee,11.267605633802818
+7,A->B,feet,D0 bis,acceptation_apprise,17.142857142857142
+7,A->B,feet,D0,juste_ideal,71.64179104477611
+7,A->B,feet,D1,seuil,0.2595039328918108
+7,A->B,feet,D1,acceptation_appris,14.084507042253522
+7,A->B,feet,D1,juste,72.38805970149254
+7,A->B,feet,D1,mauvais_cote,27.611940298507463
+7,A->B,feet,D1,sans_reponse,0.0
+7,A->B,feet,D1,latence_s,2.2480000000000473
+7,A->B,feet,D1,acceptation_testee,18.30985915492958
+7,A->B,feet,D1,acceptation_apprise,18.571428571428573
+7,A->B,feet,D1+,juste,77.61194029850746
+7,A->B,feet,D1+,mauvais_cote,22.388059701492537
+7,A->B,feet,D1+,sans_reponse,0.0
+7,A->B,feet,D1+,latence_s,3.243999999999943
+7,A->B,feet,D1+,acceptation_testee,18.30985915492958
+7,A->B,feet,D1+,acceptation_apprise,18.571428571428573
+7,A->B,feet,D1 bis,seuil,0.3798132361243776
+7,A->B,feet,D1 bis,acceptation_appris,14.285714285714285
+7,A->B,feet,D1 bis,juste,72.38805970149254
+7,A->B,feet,D1 bis,mauvais_cote,27.611940298507463
+7,A->B,feet,D1 bis,sans_reponse,0.0
+7,A->B,feet,D1 bis,latence_s,2.2799999999999727
+7,A->B,feet,D1 bis,acceptation_testee,9.859154929577464
+7,A->B,feet,D1 bis,acceptation_apprise,7.142857142857142
+7,A->B,feet,D1,juste_ideal,72.38805970149254
+7,A->B,tongue,controle,negatifs_ajoutes,72.0
+7,A->B,tongue,D0,seuil,0.6834676048757601
+7,A->B,tongue,D0,acceptation_appris,14.285714285714285
+7,A->B,tongue,D0,juste,71.64179104477611
+7,A->B,tongue,D0,mauvais_cote,27.611940298507463
+7,A->B,tongue,D0,sans_reponse,0.7462686567164178
+7,A->B,tongue,D0,latence_s,2.2919999999999163
+7,A->B,tongue,D0,acceptation_testee,17.142857142857142
+7,A->B,tongue,D0,acceptation_apprise,11.267605633802818
+7,A->B,tongue,D0+,juste,76.86567164179104
+7,A->B,tongue,D0+,mauvais_cote,22.388059701492537
+7,A->B,tongue,D0+,sans_reponse,0.7462686567164178
+7,A->B,tongue,D0+,latence_s,3.280000000000001
+7,A->B,tongue,D0+,acceptation_testee,17.142857142857142
+7,A->B,tongue,D0+,acceptation_apprise,11.267605633802818
+7,A->B,tongue,D0 bis,seuil,0.4788090837005727
+7,A->B,tongue,D0 bis,acceptation_appris,14.084507042253522
+7,A->B,tongue,D0 bis,juste,71.64179104477611
+7,A->B,tongue,D0 bis,mauvais_cote,27.611940298507463
+7,A->B,tongue,D0 bis,sans_reponse,0.7462686567164178
+7,A->B,tongue,D0 bis,latence_s,2.2799999999999727
+7,A->B,tongue,D0 bis,acceptation_testee,41.42857142857143
+7,A->B,tongue,D0 bis,acceptation_apprise,25.352112676056336
+7,A->B,tongue,D0,juste_ideal,71.64179104477611
+7,A->B,tongue,D1,seuil,0.5333842369763471
+7,A->B,tongue,D1,acceptation_appris,14.285714285714285
+7,A->B,tongue,D1,juste,71.64179104477611
+7,A->B,tongue,D1,mauvais_cote,27.611940298507463
+7,A->B,tongue,D1,sans_reponse,0.7462686567164178
+7,A->B,tongue,D1,latence_s,2.280000000000001
+7,A->B,tongue,D1,acceptation_testee,14.285714285714285
+7,A->B,tongue,D1,acceptation_apprise,9.859154929577464
+7,A->B,tongue,D1+,juste,76.86567164179104
+7,A->B,tongue,D1+,mauvais_cote,22.388059701492537
+7,A->B,tongue,D1+,sans_reponse,0.7462686567164178
+7,A->B,tongue,D1+,latence_s,3.2799999999999727
+7,A->B,tongue,D1+,acceptation_testee,14.285714285714285
+7,A->B,tongue,D1+,acceptation_apprise,9.859154929577464
+7,A->B,tongue,D1 bis,seuil,0.3137155776084959
+7,A->B,tongue,D1 bis,acceptation_appris,14.084507042253522
+7,A->B,tongue,D1 bis,juste,72.38805970149254
+7,A->B,tongue,D1 bis,mauvais_cote,27.611940298507463
+7,A->B,tongue,D1 bis,sans_reponse,0.0
+7,A->B,tongue,D1 bis,latence_s,2.2480000000000473
+7,A->B,tongue,D1 bis,acceptation_testee,32.857142857142854
+7,A->B,tongue,D1 bis,acceptation_apprise,19.718309859154928
+7,A->B,tongue,D1,juste_ideal,71.64179104477611
+7,B->A,-,controle,ecart_banc9,0.0
+7,B->A,-,controle,juste_ideal_2classes,72.38805970149254
+7,B->A,feet,controle,negatifs_ajoutes,72.0
+7,B->A,feet,D0,seuil,0.6580043015704535
+7,B->A,feet,D0,acceptation_appris,14.084507042253522
+7,B->A,feet,D0,juste,69.40298507462687
+7,B->A,feet,D0,mauvais_cote,27.611940298507463
+7,B->A,feet,D0,sans_reponse,2.9850746268656714
+7,B->A,feet,D0,latence_s,2.316000000000031
+7,B->A,feet,D0,acceptation_testee,4.225352112676056
+7,B->A,feet,D0,acceptation_apprise,17.142857142857142
+7,B->A,feet,D0+,juste,69.40298507462687
+7,B->A,feet,D0+,mauvais_cote,27.611940298507463
+7,B->A,feet,D0+,sans_reponse,2.9850746268656714
+7,B->A,feet,D0+,latence_s,3.280000000000001
+7,B->A,feet,D0+,acceptation_testee,4.225352112676056
+7,B->A,feet,D0+,acceptation_apprise,17.142857142857142
+7,B->A,feet,D0 bis,seuil,0.7061171680244642
+7,B->A,feet,D0 bis,acceptation_appris,14.285714285714285
+7,B->A,feet,D0 bis,juste,69.40298507462687
+7,B->A,feet,D0 bis,mauvais_cote,26.119402985074625
+7,B->A,feet,D0 bis,sans_reponse,4.477611940298507
+7,B->A,feet,D0 bis,latence_s,2.3239999999999554
+7,B->A,feet,D0 bis,acceptation_testee,2.8169014084507045
+7,B->A,feet,D0 bis,acceptation_apprise,14.285714285714285
+7,B->A,feet,D0,juste_ideal,73.13432835820896
+7,B->A,feet,D1,seuil,0.4153259726832508
+7,B->A,feet,D1,acceptation_appris,14.084507042253522
+7,B->A,feet,D1,juste,72.38805970149254
+7,B->A,feet,D1,mauvais_cote,26.865671641791046
+7,B->A,feet,D1,sans_reponse,0.7462686567164178
+7,B->A,feet,D1,latence_s,2.2799999999999727
+7,B->A,feet,D1,acceptation_testee,8.450704225352112
+7,B->A,feet,D1,acceptation_apprise,15.714285714285714
+7,B->A,feet,D1+,juste,71.64179104477611
+7,B->A,feet,D1+,mauvais_cote,27.611940298507463
+7,B->A,feet,D1+,sans_reponse,0.7462686567164178
+7,B->A,feet,D1+,latence_s,3.2479999999999905
+7,B->A,feet,D1+,acceptation_testee,8.450704225352112
+7,B->A,feet,D1+,acceptation_apprise,15.714285714285714
+7,B->A,feet,D1 bis,seuil,0.32182638302647565
+7,B->A,feet,D1 bis,acceptation_appris,14.285714285714285
+7,B->A,feet,D1 bis,juste,73.13432835820896
+7,B->A,feet,D1 bis,mauvais_cote,26.865671641791046
+7,B->A,feet,D1 bis,sans_reponse,0.0
+7,B->A,feet,D1 bis,latence_s,2.279999999999987
+7,B->A,feet,D1 bis,acceptation_testee,9.859154929577464
+7,B->A,feet,D1 bis,acceptation_apprise,30.0
+7,B->A,feet,D1,juste_ideal,73.13432835820896
+7,B->A,tongue,controle,negatifs_ajoutes,72.0
+7,B->A,tongue,D0,seuil,0.7061171680244642
+7,B->A,tongue,D0,acceptation_appris,14.285714285714285
+7,B->A,tongue,D0,juste,69.40298507462687
+7,B->A,tongue,D0,mauvais_cote,26.119402985074625
+7,B->A,tongue,D0,sans_reponse,4.477611940298507
+7,B->A,tongue,D0,latence_s,2.3239999999999554
+7,B->A,tongue,D0,acceptation_testee,14.285714285714285
+7,B->A,tongue,D0,acceptation_apprise,2.8169014084507045
+7,B->A,tongue,D0+,juste,68.65671641791045
+7,B->A,tongue,D0+,mauvais_cote,26.865671641791046
+7,B->A,tongue,D0+,sans_reponse,4.477611940298507
+7,B->A,tongue,D0+,latence_s,3.2860000000000014
+7,B->A,tongue,D0+,acceptation_testee,14.285714285714285
+7,B->A,tongue,D0+,acceptation_apprise,2.8169014084507045
+7,B->A,tongue,D0 bis,seuil,0.6580043015704535
+7,B->A,tongue,D0 bis,acceptation_appris,14.084507042253522
+7,B->A,tongue,D0 bis,juste,69.40298507462687
+7,B->A,tongue,D0 bis,mauvais_cote,27.611940298507463
+7,B->A,tongue,D0 bis,sans_reponse,2.9850746268656714
+7,B->A,tongue,D0 bis,latence_s,2.316000000000031
+7,B->A,tongue,D0 bis,acceptation_testee,17.142857142857142
+7,B->A,tongue,D0 bis,acceptation_apprise,4.225352112676056
+7,B->A,tongue,D0,juste_ideal,70.1492537313433
+7,B->A,tongue,D1,seuil,0.5739050868185307
+7,B->A,tongue,D1,acceptation_appris,14.285714285714285
+7,B->A,tongue,D1,juste,70.1492537313433
+7,B->A,tongue,D1,mauvais_cote,26.865671641791046
+7,B->A,tongue,D1,sans_reponse,2.9850746268656714
+7,B->A,tongue,D1,latence_s,2.303999999999945
+7,B->A,tongue,D1,acceptation_testee,10.0
+7,B->A,tongue,D1,acceptation_apprise,1.4084507042253522
+7,B->A,tongue,D1+,juste,70.1492537313433
+7,B->A,tongue,D1+,mauvais_cote,26.865671641791046
+7,B->A,tongue,D1+,sans_reponse,2.9850746268656714
+7,B->A,tongue,D1+,latence_s,3.2799999999999727
+7,B->A,tongue,D1+,acceptation_testee,10.0
+7,B->A,tongue,D1+,acceptation_apprise,1.4084507042253522
+7,B->A,tongue,D1 bis,seuil,0.3773926248576078
+7,B->A,tongue,D1 bis,acceptation_appris,14.084507042253522
+7,B->A,tongue,D1 bis,juste,73.13432835820896
+7,B->A,tongue,D1 bis,mauvais_cote,26.119402985074625
+7,B->A,tongue,D1 bis,sans_reponse,0.7462686567164178
+7,B->A,tongue,D1 bis,latence_s,2.279999999999987
+7,B->A,tongue,D1 bis,acceptation_testee,30.0
+7,B->A,tongue,D1 bis,acceptation_apprise,7.042253521126761
+7,B->A,tongue,D1,juste_ideal,73.13432835820896
+8,A->B,-,controle,ecart_banc9,0.0
+8,A->B,-,controle,juste_ideal_2classes,62.68656716417911
+8,A->B,feet,controle,negatifs_ajoutes,72.0
+8,A->B,feet,D0,seuil,0.6624112425093828
+8,A->B,feet,D0,acceptation_appris,14.084507042253522
+8,A->B,feet,D0,juste,67.91044776119402
+8,A->B,feet,D0,mauvais_cote,1.4925373134328357
+8,A->B,feet,D0,sans_reponse,30.597014925373134
+8,A->B,feet,D0,latence_s,2.316000000000031
+8,A->B,feet,D0,acceptation_testee,15.492957746478872
+8,A->B,feet,D0,acceptation_apprise,37.142857142857146
+8,A->B,feet,D0+,juste,64.92537313432835
+8,A->B,feet,D0+,mauvais_cote,4.477611940298507
+8,A->B,feet,D0+,sans_reponse,30.597014925373134
+8,A->B,feet,D0+,latence_s,3.2919999999999163
+8,A->B,feet,D0+,acceptation_testee,15.492957746478872
+8,A->B,feet,D0+,acceptation_apprise,37.142857142857146
+8,A->B,feet,D0 bis,seuil,0.9259573699046874
+8,A->B,feet,D0 bis,acceptation_appris,14.285714285714285
+8,A->B,feet,D0 bis,juste,31.343283582089555
+8,A->B,feet,D0 bis,mauvais_cote,0.7462686567164178
+8,A->B,feet,D0 bis,sans_reponse,67.91044776119402
+8,A->B,feet,D0 bis,latence_s,2.368000000000052
+8,A->B,feet,D0 bis,acceptation_testee,0.0
+8,A->B,feet,D0 bis,acceptation_apprise,14.285714285714285
+8,A->B,feet,D0,juste_ideal,71.64179104477611
+8,A->B,feet,D1,seuil,0.6516919574269666
+8,A->B,feet,D1,acceptation_appris,14.084507042253522
+8,A->B,feet,D1,juste,57.46268656716418
+8,A->B,feet,D1,mauvais_cote,2.2388059701492535
+8,A->B,feet,D1,sans_reponse,40.298507462686565
+8,A->B,feet,D1,latence_s,2.3519999999998618
+8,A->B,feet,D1,acceptation_testee,18.30985915492958
+8,A->B,feet,D1,acceptation_apprise,20.0
+8,A->B,feet,D1+,juste,56.71641791044776
+8,A->B,feet,D1+,mauvais_cote,2.9850746268656714
+8,A->B,feet,D1+,sans_reponse,40.298507462686565
+8,A->B,feet,D1+,latence_s,3.3460000000000605
+8,A->B,feet,D1+,acceptation_testee,18.30985915492958
+8,A->B,feet,D1+,acceptation_apprise,20.0
+8,A->B,feet,D1 bis,seuil,0.7861559628416941
+8,A->B,feet,D1 bis,acceptation_appris,14.285714285714285
+8,A->B,feet,D1 bis,juste,44.02985074626866
+8,A->B,feet,D1 bis,mauvais_cote,1.4925373134328357
+8,A->B,feet,D1 bis,sans_reponse,54.47761194029851
+8,A->B,feet,D1 bis,latence_s,2.372000000000071
+8,A->B,feet,D1 bis,acceptation_testee,5.633802816901409
+8,A->B,feet,D1 bis,acceptation_apprise,11.428571428571429
+8,A->B,feet,D1,juste_ideal,64.92537313432835
+8,A->B,tongue,controle,negatifs_ajoutes,72.0
+8,A->B,tongue,D0,seuil,0.9259573699046874
+8,A->B,tongue,D0,acceptation_appris,14.285714285714285
+8,A->B,tongue,D0,juste,31.343283582089555
+8,A->B,tongue,D0,mauvais_cote,0.7462686567164178
+8,A->B,tongue,D0,sans_reponse,67.91044776119402
+8,A->B,tongue,D0,latence_s,2.368000000000052
+8,A->B,tongue,D0,acceptation_testee,14.285714285714285
+8,A->B,tongue,D0,acceptation_apprise,0.0
+8,A->B,tongue,D0+,juste,30.597014925373134
+8,A->B,tongue,D0+,mauvais_cote,1.4925373134328357
+8,A->B,tongue,D0+,sans_reponse,67.91044776119402
+8,A->B,tongue,D0+,latence_s,3.3640000000000327
+8,A->B,tongue,D0+,acceptation_testee,14.285714285714285
+8,A->B,tongue,D0+,acceptation_apprise,0.0
+8,A->B,tongue,D0 bis,seuil,0.6624112425093828
+8,A->B,tongue,D0 bis,acceptation_appris,14.084507042253522
+8,A->B,tongue,D0 bis,juste,67.91044776119402
+8,A->B,tongue,D0 bis,mauvais_cote,1.4925373134328357
+8,A->B,tongue,D0 bis,sans_reponse,30.597014925373134
+8,A->B,tongue,D0 bis,latence_s,2.316000000000031
+8,A->B,tongue,D0 bis,acceptation_testee,37.142857142857146
+8,A->B,tongue,D0 bis,acceptation_apprise,15.492957746478872
+8,A->B,tongue,D0,juste_ideal,47.76119402985074
+8,A->B,tongue,D1,seuil,0.9589933590640631
+8,A->B,tongue,D1,acceptation_appris,14.285714285714285
+8,A->B,tongue,D1,juste,22.388059701492537
+8,A->B,tongue,D1,mauvais_cote,0.7462686567164178
+8,A->B,tongue,D1,sans_reponse,76.86567164179104
+8,A->B,tongue,D1,latence_s,2.4319999999999027
+8,A->B,tongue,D1,acceptation_testee,12.857142857142856
+8,A->B,tongue,D1,acceptation_apprise,0.0
+8,A->B,tongue,D1+,juste,22.388059701492537
+8,A->B,tongue,D1+,mauvais_cote,0.7462686567164178
+8,A->B,tongue,D1+,sans_reponse,76.86567164179104
+8,A->B,tongue,D1+,latence_s,3.4379999999998176
+8,A->B,tongue,D1+,acceptation_testee,12.857142857142856
+8,A->B,tongue,D1+,acceptation_apprise,0.0
+8,A->B,tongue,D1 bis,seuil,0.43128127116007303
+8,A->B,tongue,D1 bis,acceptation_appris,14.084507042253522
+8,A->B,tongue,D1 bis,juste,85.82089552238806
+8,A->B,tongue,D1 bis,mauvais_cote,2.9850746268656714
+8,A->B,tongue,D1 bis,sans_reponse,11.194029850746269
+8,A->B,tongue,D1 bis,latence_s,2.2480000000000473
+8,A->B,tongue,D1 bis,acceptation_testee,57.14285714285714
+8,A->B,tongue,D1 bis,acceptation_apprise,19.718309859154928
+8,A->B,tongue,D1,juste_ideal,47.76119402985074
+8,B->A,-,controle,ecart_banc9,0.0
+8,B->A,-,controle,juste_ideal_2classes,61.940298507462686
+8,B->A,feet,controle,negatifs_ajoutes,72.0
+8,B->A,feet,D0,seuil,0.4800713688324523
+8,B->A,feet,D0,acceptation_appris,14.084507042253522
+8,B->A,feet,D0,juste,82.08955223880598
+8,B->A,feet,D0,mauvais_cote,2.9850746268656714
+8,B->A,feet,D0,sans_reponse,14.925373134328357
+8,B->A,feet,D0,latence_s,2.319999999999993
+8,B->A,feet,D0,acceptation_testee,19.718309859154928
+8,B->A,feet,D0,acceptation_apprise,57.14285714285714
+8,B->A,feet,D0+,juste,78.35820895522389
+8,B->A,feet,D0+,mauvais_cote,6.7164179104477615
+8,B->A,feet,D0+,sans_reponse,14.925373134328357
+8,B->A,feet,D0+,latence_s,3.3239999999999554
+8,B->A,feet,D0+,acceptation_testee,19.718309859154928
+8,B->A,feet,D0+,acceptation_apprise,57.14285714285714
+8,B->A,feet,D0 bis,seuil,0.8324555189689977
+8,B->A,feet,D0 bis,acceptation_appris,14.285714285714285
+8,B->A,feet,D0 bis,juste,35.82089552238806
+8,B->A,feet,D0 bis,mauvais_cote,0.7462686567164178
+8,B->A,feet,D0 bis,sans_reponse,63.43283582089553
+8,B->A,feet,D0 bis,latence_s,2.354000000000042
+8,B->A,feet,D0 bis,acceptation_testee,4.225352112676056
+8,B->A,feet,D0 bis,acceptation_apprise,20.0
+8,B->A,feet,D0,juste_ideal,82.08955223880598
+8,B->A,feet,D1,seuil,0.5428358814534441
+8,B->A,feet,D1,acceptation_appris,14.084507042253522
+8,B->A,feet,D1,juste,73.13432835820896
+8,B->A,feet,D1,mauvais_cote,2.9850746268656714
+8,B->A,feet,D1,sans_reponse,23.88059701492537
+8,B->A,feet,D1,latence_s,2.3460000000000036
+8,B->A,feet,D1,acceptation_testee,23.943661971830984
+8,B->A,feet,D1,acceptation_apprise,37.142857142857146
+8,B->A,feet,D1+,juste,70.1492537313433
+8,B->A,feet,D1+,mauvais_cote,5.970149253731343
+8,B->A,feet,D1+,sans_reponse,23.88059701492537
+8,B->A,feet,D1+,latence_s,3.344000000000051
+8,B->A,feet,D1+,acceptation_testee,23.943661971830984
+8,B->A,feet,D1+,acceptation_apprise,37.142857142857146
+8,B->A,feet,D1 bis,seuil,0.6939679583225331
+8,B->A,feet,D1 bis,acceptation_appris,14.285714285714285
+8,B->A,feet,D1 bis,juste,52.23880597014925
+8,B->A,feet,D1 bis,mauvais_cote,3.731343283582089
+8,B->A,feet,D1 bis,sans_reponse,44.02985074626866
+8,B->A,feet,D1 bis,latence_s,2.352000000000089
+8,B->A,feet,D1 bis,acceptation_testee,9.859154929577464
+8,B->A,feet,D1 bis,acceptation_apprise,21.428571428571427
+8,B->A,feet,D1,juste_ideal,70.8955223880597
+8,B->A,tongue,controle,negatifs_ajoutes,72.0
+8,B->A,tongue,D0,seuil,0.8324555189689977
+8,B->A,tongue,D0,acceptation_appris,14.285714285714285
+8,B->A,tongue,D0,juste,35.82089552238806
+8,B->A,tongue,D0,mauvais_cote,0.7462686567164178
+8,B->A,tongue,D0,sans_reponse,63.43283582089553
+8,B->A,tongue,D0,latence_s,2.354000000000042
+8,B->A,tongue,D0,acceptation_testee,20.0
+8,B->A,tongue,D0,acceptation_apprise,4.225352112676056
+8,B->A,tongue,D0+,juste,35.07462686567165
+8,B->A,tongue,D0+,mauvais_cote,1.4925373134328357
+8,B->A,tongue,D0+,sans_reponse,63.43283582089553
+8,B->A,tongue,D0+,latence_s,3.3559999999999945
+8,B->A,tongue,D0+,acceptation_testee,20.0
+8,B->A,tongue,D0+,acceptation_apprise,4.225352112676056
+8,B->A,tongue,D0 bis,seuil,0.4800713688324523
+8,B->A,tongue,D0 bis,acceptation_appris,14.084507042253522
+8,B->A,tongue,D0 bis,juste,82.08955223880598
+8,B->A,tongue,D0 bis,mauvais_cote,2.9850746268656714
+8,B->A,tongue,D0 bis,sans_reponse,14.925373134328357
+8,B->A,tongue,D0 bis,latence_s,2.319999999999993
+8,B->A,tongue,D0 bis,acceptation_testee,57.14285714285714
+8,B->A,tongue,D0 bis,acceptation_apprise,19.718309859154928
+8,B->A,tongue,D0,juste_ideal,35.82089552238806
+8,B->A,tongue,D1,seuil,0.8723922630527974
+8,B->A,tongue,D1,acceptation_appris,14.285714285714285
+8,B->A,tongue,D1,juste,32.08955223880597
+8,B->A,tongue,D1,mauvais_cote,0.0
+8,B->A,tongue,D1,sans_reponse,67.91044776119402
+8,B->A,tongue,D1,latence_s,2.352000000000089
+8,B->A,tongue,D1,acceptation_testee,21.428571428571427
+8,B->A,tongue,D1,acceptation_apprise,1.4084507042253522
+8,B->A,tongue,D1+,juste,29.850746268656714
+8,B->A,tongue,D1+,mauvais_cote,2.2388059701492535
+8,B->A,tongue,D1+,sans_reponse,67.91044776119402
+8,B->A,tongue,D1+,latence_s,3.3500000000000796
+8,B->A,tongue,D1+,acceptation_testee,21.428571428571427
+8,B->A,tongue,D1+,acceptation_apprise,1.4084507042253522
+8,B->A,tongue,D1 bis,seuil,0.3578367342163741
+8,B->A,tongue,D1 bis,acceptation_appris,14.084507042253522
+8,B->A,tongue,D1 bis,juste,90.29850746268657
+8,B->A,tongue,D1 bis,mauvais_cote,3.731343283582089
+8,B->A,tongue,D1 bis,sans_reponse,5.970149253731343
+8,B->A,tongue,D1 bis,latence_s,2.315999999999974
+8,B->A,tongue,D1 bis,acceptation_testee,72.85714285714285
+8,B->A,tongue,D1 bis,acceptation_apprise,23.943661971830984
+8,B->A,tongue,D1,juste_ideal,30.597014925373134
+9,A->B,-,controle,ecart_banc9,0.0
+9,A->B,-,controle,juste_ideal_2classes,60.447761194029844
+9,A->B,feet,controle,negatifs_ajoutes,72.0
+9,A->B,feet,D0,seuil,0.2927767333562896
+9,A->B,feet,D0,acceptation_appris,13.636363636363635
+9,A->B,feet,D0,juste,69.40298507462687
+9,A->B,feet,D0,mauvais_cote,17.16417910447761
+9,A->B,feet,D0,sans_reponse,13.432835820895523
+9,A->B,feet,D0,latence_s,2.316000000000031
+9,A->B,feet,D0,acceptation_testee,9.859154929577464
+9,A->B,feet,D0,acceptation_apprise,58.57142857142858
+9,A->B,feet,D0+,juste,70.8955223880597
+9,A->B,feet,D0+,mauvais_cote,15.671641791044777
+9,A->B,feet,D0+,sans_reponse,13.432835820895523
+9,A->B,feet,D0+,latence_s,3.2919999999999163
+9,A->B,feet,D0+,acceptation_testee,9.859154929577464
+9,A->B,feet,D0+,acceptation_apprise,58.57142857142858
+9,A->B,feet,D0 bis,seuil,0.9474967491253024
+9,A->B,feet,D0 bis,acceptation_appris,14.0625
+9,A->B,feet,D0 bis,juste,37.3134328358209
+9,A->B,feet,D0 bis,mauvais_cote,6.7164179104477615
+9,A->B,feet,D0 bis,sans_reponse,55.970149253731336
+9,A->B,feet,D0 bis,latence_s,2.4799999999999613
+9,A->B,feet,D0 bis,acceptation_testee,0.0
+9,A->B,feet,D0 bis,acceptation_apprise,4.285714285714286
+9,A->B,feet,D0,juste_ideal,76.11940298507463
+9,A->B,feet,D1,seuil,0.3386669552087026
+9,A->B,feet,D1,acceptation_appris,13.636363636363635
+9,A->B,feet,D1,juste,64.17910447761194
+9,A->B,feet,D1,mauvais_cote,18.65671641791045
+9,A->B,feet,D1,sans_reponse,17.16417910447761
+9,A->B,feet,D1,latence_s,2.319999999999993
+9,A->B,feet,D1,acceptation_testee,9.859154929577464
+9,A->B,feet,D1,acceptation_apprise,17.142857142857142
+9,A->B,feet,D1+,juste,67.16417910447761
+9,A->B,feet,D1+,mauvais_cote,15.671641791044777
+9,A->B,feet,D1+,sans_reponse,17.16417910447761
+9,A->B,feet,D1+,latence_s,3.2859999999999587
+9,A->B,feet,D1+,acceptation_testee,9.859154929577464
+9,A->B,feet,D1+,acceptation_apprise,17.142857142857142
+9,A->B,feet,D1 bis,seuil,0.689542166977875
+9,A->B,feet,D1 bis,acceptation_appris,14.0625
+9,A->B,feet,D1 bis,juste,47.76119402985074
+9,A->B,feet,D1 bis,mauvais_cote,16.417910447761194
+9,A->B,feet,D1 bis,sans_reponse,35.82089552238806
+9,A->B,feet,D1 bis,latence_s,2.3240000000000407
+9,A->B,feet,D1 bis,acceptation_testee,2.8169014084507045
+9,A->B,feet,D1 bis,acceptation_apprise,7.142857142857142
+9,A->B,feet,D1,juste_ideal,75.3731343283582
+9,A->B,tongue,controle,negatifs_ajoutes,72.0
+9,A->B,tongue,D0,seuil,0.9474967491253024
+9,A->B,tongue,D0,acceptation_appris,14.0625
+9,A->B,tongue,D0,juste,37.3134328358209
+9,A->B,tongue,D0,mauvais_cote,6.7164179104477615
+9,A->B,tongue,D0,sans_reponse,55.970149253731336
+9,A->B,tongue,D0,latence_s,2.4799999999999613
+9,A->B,tongue,D0,acceptation_testee,4.285714285714286
+9,A->B,tongue,D0,acceptation_apprise,0.0
+9,A->B,tongue,D0+,juste,37.3134328358209
+9,A->B,tongue,D0+,mauvais_cote,6.7164179104477615
+9,A->B,tongue,D0+,sans_reponse,55.970149253731336
+9,A->B,tongue,D0+,latence_s,3.47199999999998
+9,A->B,tongue,D0+,acceptation_testee,4.285714285714286
+9,A->B,tongue,D0+,acceptation_apprise,0.0
+9,A->B,tongue,D0 bis,seuil,0.2927767333562896
+9,A->B,tongue,D0 bis,acceptation_appris,13.636363636363635
+9,A->B,tongue,D0 bis,juste,69.40298507462687
+9,A->B,tongue,D0 bis,mauvais_cote,17.16417910447761
+9,A->B,tongue,D0 bis,sans_reponse,13.432835820895523
+9,A->B,tongue,D0 bis,latence_s,2.316000000000031
+9,A->B,tongue,D0 bis,acceptation_testee,58.57142857142858
+9,A->B,tongue,D0 bis,acceptation_apprise,9.859154929577464
+9,A->B,tongue,D0,juste_ideal,47.76119402985074
+9,A->B,tongue,D1,seuil,0.9381258400280015
+9,A->B,tongue,D1,acceptation_appris,14.0625
+9,A->B,tongue,D1,juste,37.3134328358209
+9,A->B,tongue,D1,mauvais_cote,11.194029850746269
+9,A->B,tongue,D1,sans_reponse,51.49253731343284
+9,A->B,tongue,D1,latence_s,2.4560000000000173
+9,A->B,tongue,D1,acceptation_testee,10.0
+9,A->B,tongue,D1,acceptation_apprise,0.0
+9,A->B,tongue,D1+,juste,42.53731343283582
+9,A->B,tongue,D1+,mauvais_cote,5.970149253731343
+9,A->B,tongue,D1+,sans_reponse,51.49253731343284
+9,A->B,tongue,D1+,latence_s,3.352000000000089
+9,A->B,tongue,D1+,acceptation_testee,10.0
+9,A->B,tongue,D1+,acceptation_apprise,0.0
+9,A->B,tongue,D1 bis,seuil,0.25765551229097555
+9,A->B,tongue,D1 bis,acceptation_appris,13.636363636363635
+9,A->B,tongue,D1 bis,juste,69.40298507462687
+9,A->B,tongue,D1 bis,mauvais_cote,17.91044776119403
+9,A->B,tongue,D1 bis,sans_reponse,12.686567164179104
+9,A->B,tongue,D1 bis,latence_s,2.315999999999974
+9,A->B,tongue,D1 bis,acceptation_testee,57.14285714285714
+9,A->B,tongue,D1 bis,acceptation_apprise,8.450704225352112
+9,A->B,tongue,D1,juste_ideal,47.76119402985074
+9,B->A,-,controle,ecart_banc9,0.0
+9,B->A,-,controle,juste_ideal_2classes,55.970149253731336
+9,B->A,feet,controle,negatifs_ajoutes,72.0
+9,B->A,feet,D0,seuil,0.5026308001545737
+9,B->A,feet,D0,acceptation_appris,14.084507042253522
+9,B->A,feet,D0,juste,80.59701492537313
+9,B->A,feet,D0,mauvais_cote,6.7164179104477615
+9,B->A,feet,D0,sans_reponse,12.686567164179104
+9,B->A,feet,D0,latence_s,2.2799999999999727
+9,B->A,feet,D0,acceptation_testee,21.21212121212121
+9,B->A,feet,D0,acceptation_apprise,68.75
+9,B->A,feet,D0+,juste,69.40298507462687
+9,B->A,feet,D0+,mauvais_cote,17.91044776119403
+9,B->A,feet,D0+,sans_reponse,12.686567164179104
+9,B->A,feet,D0+,latence_s,3.2799999999999727
+9,B->A,feet,D0+,acceptation_testee,21.21212121212121
+9,B->A,feet,D0+,acceptation_apprise,68.75
+9,B->A,feet,D0 bis,seuil,0.7063926154664903
+9,B->A,feet,D0 bis,acceptation_appris,14.285714285714285
+9,B->A,feet,D0 bis,juste,62.68656716417911
+9,B->A,feet,D0 bis,mauvais_cote,5.970149253731343
+9,B->A,feet,D0 bis,sans_reponse,31.343283582089555
+9,B->A,feet,D0 bis,latence_s,2.2799999999999727
+9,B->A,feet,D0 bis,acceptation_testee,9.090909090909092
+9,B->A,feet,D0 bis,acceptation_apprise,46.875
+9,B->A,feet,D0,juste_ideal,80.59701492537313
+9,B->A,feet,D1,seuil,0.5271380182728909
+9,B->A,feet,D1,acceptation_appris,14.084507042253522
+9,B->A,feet,D1,juste,73.88059701492537
+9,B->A,feet,D1,mauvais_cote,6.7164179104477615
+9,B->A,feet,D1,sans_reponse,19.402985074626866
+9,B->A,feet,D1,latence_s,2.2799999999999727
+9,B->A,feet,D1,acceptation_testee,18.181818181818183
+9,B->A,feet,D1,acceptation_apprise,43.75
+9,B->A,feet,D1+,juste,63.43283582089553
+9,B->A,feet,D1+,mauvais_cote,17.16417910447761
+9,B->A,feet,D1+,sans_reponse,19.402985074626866
+9,B->A,feet,D1+,latence_s,3.2799999999999727
+9,B->A,feet,D1+,acceptation_testee,18.181818181818183
+9,B->A,feet,D1+,acceptation_apprise,43.75
+9,B->A,feet,D1 bis,seuil,0.40320907351147134
+9,B->A,feet,D1 bis,acceptation_appris,14.285714285714285
+9,B->A,feet,D1 bis,juste,79.1044776119403
+9,B->A,feet,D1 bis,mauvais_cote,7.462686567164178
+9,B->A,feet,D1 bis,sans_reponse,13.432835820895523
+9,B->A,feet,D1 bis,latence_s,2.2799999999999727
+9,B->A,feet,D1 bis,acceptation_testee,30.303030303030305
+9,B->A,feet,D1 bis,acceptation_apprise,54.6875
+9,B->A,feet,D1,juste_ideal,74.6268656716418
+9,B->A,tongue,controle,negatifs_ajoutes,72.0
+9,B->A,tongue,D0,seuil,0.7063926154664903
+9,B->A,tongue,D0,acceptation_appris,14.285714285714285
+9,B->A,tongue,D0,juste,62.68656716417911
+9,B->A,tongue,D0,mauvais_cote,5.970149253731343
+9,B->A,tongue,D0,sans_reponse,31.343283582089555
+9,B->A,tongue,D0,latence_s,2.2799999999999727
+9,B->A,tongue,D0,acceptation_testee,46.875
+9,B->A,tongue,D0,acceptation_apprise,9.090909090909092
+9,B->A,tongue,D0+,juste,55.970149253731336
+9,B->A,tongue,D0+,mauvais_cote,12.686567164179104
+9,B->A,tongue,D0+,sans_reponse,31.343283582089555
+9,B->A,tongue,D0+,latence_s,3.2799999999999727
+9,B->A,tongue,D0+,acceptation_testee,46.875
+9,B->A,tongue,D0+,acceptation_apprise,9.090909090909092
+9,B->A,tongue,D0 bis,seuil,0.5026308001545737
+9,B->A,tongue,D0 bis,acceptation_appris,14.084507042253522
+9,B->A,tongue,D0 bis,juste,80.59701492537313
+9,B->A,tongue,D0 bis,mauvais_cote,6.7164179104477615
+9,B->A,tongue,D0 bis,sans_reponse,12.686567164179104
+9,B->A,tongue,D0 bis,latence_s,2.2799999999999727
+9,B->A,tongue,D0 bis,acceptation_testee,68.75
+9,B->A,tongue,D0 bis,acceptation_apprise,21.21212121212121
+9,B->A,tongue,D0,juste_ideal,29.1044776119403
+9,B->A,tongue,D1,seuil,0.7022139243336936
+9,B->A,tongue,D1,acceptation_appris,14.285714285714285
+9,B->A,tongue,D1,juste,64.92537313432835
+9,B->A,tongue,D1,mauvais_cote,5.970149253731343
+9,B->A,tongue,D1,sans_reponse,29.1044776119403
+9,B->A,tongue,D1,latence_s,2.2800000000000864
+9,B->A,tongue,D1,acceptation_testee,42.1875
+9,B->A,tongue,D1,acceptation_apprise,3.0303030303030303
+9,B->A,tongue,D1+,juste,55.970149253731336
+9,B->A,tongue,D1+,mauvais_cote,14.925373134328357
+9,B->A,tongue,D1+,sans_reponse,29.1044776119403
+9,B->A,tongue,D1+,latence_s,3.2799999999997453
+9,B->A,tongue,D1+,acceptation_testee,42.1875
+9,B->A,tongue,D1+,acceptation_apprise,3.0303030303030303
+9,B->A,tongue,D1 bis,seuil,0.3063632954563424
+9,B->A,tongue,D1 bis,acceptation_appris,14.084507042253522
+9,B->A,tongue,D1 bis,juste,88.05970149253731
+9,B->A,tongue,D1 bis,mauvais_cote,7.462686567164178
+9,B->A,tongue,D1 bis,sans_reponse,4.477611940298507
+9,B->A,tongue,D1 bis,latence_s,2.2799999999999727
+9,B->A,tongue,D1 bis,acceptation_testee,76.5625
+9,B->A,tongue,D1 bis,acceptation_apprise,16.666666666666664
+9,B->A,tongue,D1,juste_ideal,39.55223880597015

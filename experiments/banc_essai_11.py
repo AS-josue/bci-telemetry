@@ -27,18 +27,25 @@ Lignes (une seule chose change par rapport au banc 10 : ce qui est noté comme �
   C<b>      courbe de compromis : meilleur seuil CONNU APRÈS COUP pour une acceptation sur le vrai repos <= b %
             (diagnostic, pas un niveau)
 
-Critères figés avant tout résultat réel (proposés 2026-12-15, à confirmer par l'utilisateur avant lancement) :
+Critères figés avant tout résultat réel (proposés 2026-12-15, VALIDÉS par l'utilisateur le 2026-12-16) :
   Q1  moyenne de S_pieds et S_langue sur le repos (tous runs) : <= 10 % mieux refusé que pieds/langue ;
       10 à 20 % comparable ; > 20 % moins bien refusé. La pire condition est toujours affichée.
   Q2  S_repos : prototype si >= 60 % de justes ET acceptation repos <= 20 % ; partiel si >= 40 % ET <= 20 % ;
       sinon insuffisant. Niveau valable pour LE REPOS : l'acceptation pieds/langue est affichée à côté.
   Q3  S_L0 : <= 2,0 fausses/min (visé 1,0) ; référence 1,38 (banc 9, « repos » avant l'indice).
+Les verdicts Q1 à Q3 utilisent le repos GROUPÉ (tous les runs de repos) : ils ne dépendent pas du nom donné à
+chaque run. Seul le découpage par condition en dépend : ses noms (yeux ouverts / fermés / mouvements) suivent
+l'ordre de la description 2a et sont marqués « ? » tant que l'empreinte physiologique ne les confirme pas.
 
-    python -m experiments.banc_essai_11 --inventaire          # ~1 min : structure des .mat, sans calcul
+Correction du 2026-12-16 (après l'essai sur le sujet 1) : j'avais supposé des durées de 120 / 60 / 60 s ; les
+fichiers ont des runs de 80 à 166 s. Le contrôle de durée devient une simple information (le nombre de blocs
+suffit), et l'inventaire affiche une empreinte physiologique de chaque run (alpha arrière, énergie oculaire).
+
+    python -m experiments.banc_essai_11 --inventaire          # ~2 min : structure des .mat + empreinte des runs
     python -m experiments.banc_essai_11 --sujets 1            # essai rapide
     python -m experiments.banc_essai_11                       # les 9 sujets
 Entrées : fichiers .mat de MOABB, results/banc_09/ (CSV complet), results/banc_10/ (CSV 10b + flux10_sujetN.npz).
-Sorties : results/banc_11/
+Sorties : results/banc_11/  (le CSV contient aussi des lignes config = "physio" : une empreinte par run de repos)
 """
 import argparse
 import time
@@ -50,7 +57,7 @@ import numpy as np
 import pandas as pd
 from moabb.datasets import BNCI2014_001
 from scipy.io import loadmat
-from scipy.signal import welch
+from scipy.signal import butter, sosfiltfilt, welch
 
 from experiments.banc_essai_7 import (
     DUREE_S, GAUCHE_DROITE, MEMOIRE_S, N_CALIB, TOUS, charger_continu, cov_flux, filtrer, ic95, modele,
@@ -74,13 +81,13 @@ warnings.filterwarnings("ignore")
 # Réglages et critères fixés AVANT les résultats : ne pas les retoucher après coup
 CONDITIONS = ("ouverts", "fermes", "mouvements")
 NOMS_COND = {"ouverts": "yeux ouverts", "fermes": "yeux fermés", "mouvements": "mouvements des yeux"}
-DUREES_S = {"ouverts": 120.0, "fermes": 60.0, "mouvements": 60.0}   # durées attendues (description 2a)
-TOL_DUREE_S = 20.0
 SAUT_S = 2.0                  # secondes ignorées au début de chaque run de repos (amorçage du filtre)
 N_PAR_BLOC = 3                # décisions par fenêtre d'écoute simulée (comme 10a : 3 décisions)
 PAS_BLOC = 6                  # décisions entre deux débuts de bloc : 3 s, sans recouvrement
 POSTERIEURS = slice(18, 22)   # P1, Pz, P2, POz
-SEUIL_BERGER = 80.0           # % de sessions où l'alpha fermé > ouvert (contrôle de l'ordre des runs)
+FRONTAUX = slice(0, 6)        # Fz, FC3, FC1, FCz, FC2, FC4 : voient les clignements et les mouvements des yeux
+BANDE_OCULAIRE = (1.0, 10.0)  # Hz : bande des clignements et des mouvements des yeux
+SEUIL_ETIQUETTES = 80.0       # % de sessions où l'empreinte physiologique confirme l'ordre nominal des runs
 MIN_BLOCS = 15                # blocs de repos minimum par condition et par session
 REPOS_MIEUX, REPOS_PAREIL = 10.0, 20.0     # question 1 (%)
 FA_REF_B9 = 1.38              # fausses/min de L0 au banc 9 (repos = avant l'indice)
@@ -125,18 +132,64 @@ def structure(runs):
 
 
 def inventaire(sujets):
-    print("=== INVENTAIRE des fichiers .mat (aucun calcul) ===")
+    print("=== INVENTAIRE des fichiers .mat (structure + empreinte physiologique des runs de repos) ===")
+    ligne_s = []
     for s in sujets:
         for session, chemin in chemins_mat(s).items():
             runs = lire_runs_mat(chemin)
             avec, repos = structure(runs)
-            print(f"\nS{s} {'T (0train)' if session == 0 else 'E (1test)'} : {Path(chemin).name}, "
+            nom_s = f"S{s} {'T' if session == 0 else 'E'}"
+            print(f"\n{nom_s} ({'0train' if session == 0 else '1test'}) : {Path(chemin).name}, "
                   f"{len(runs)} runs, {len(avec)} avec essais, repos : {repos if repos is not None else 'IMPRÉVU'}")
             for i, r in enumerate(runs):
                 x = r["X"]
                 print(f"   run {i} : {x.shape[0]:>7d} éch. x {x.shape[1]} colonnes, {r['fs']:.0f} Hz, "
                       f"{x.shape[0] / r['fs']:6.1f} s, {r['n_essais']:>3d} essais, "
                       f"écart-type EEG {np.nanstd(x[:, :22]):6.1f}, valeurs manquantes {int((~np.isfinite(x)).sum())}")
+            if not repos:
+                continue
+            ph = {c: physio_run(runs[i]["X"], runs[i]["fs"]) for c, i in repos.items()}
+            print("   empreinte des runs de repos (signal brut ; nom = ordre nominal de la description 2a, à confirmer) :")
+            print("      run  nom nominal            durée s  alpha arrière  alpha relatif  oculaire avant  oculaire EOG")
+            print("                                              (µV²/Hz)           (%)           (µV)          (µV)")
+            for c, i in repos.items():
+                p = ph[c]
+                print(f"      {i:>3d}  {NOMS_COND[c]:<21s}{p['duree']:>8.1f}{p['alpha_abs']:>15.2f}{p['alpha_rel']:>15.1f}"
+                      f"{p['ocul_avant']:>16.1f}{p['ocul_eog']:>14.1f}")
+            ligne_s.append((nom_s, ph))
+
+    print("\n=== RÉSUMÉ PHYSIOLOGIQUE : les noms nominaux (1er run = yeux ouverts, 2e = fermés, 3e = mouvements) "
+          "sont-ils plausibles ? ===")
+    print("  (alpha = rythme de repos 8-13 Hz à l'arrière : il monte yeux fermés ; énergie oculaire = clignements et "
+          "mouvements des yeux : maximale pendant les mouvements)\n")
+    en_tete = ["session", "alpha 1er", "alpha 2e", "alpha 3e", "2e / 1er", "ocul. 1er", "ocul. 2e", "ocul. 3e",
+               "alpha max", "ocul. max"]
+    print("  " + f"{en_tete[0]:<9s}" + "".join(f"{t:>11s}" for t in en_tete[1:]))
+    rapports, ordre_a, ordre_o = [], [], []
+    for nom_s, ph in ligne_s:
+        a = [ph[c]["alpha_abs"] if c in ph else np.nan for c in CONDITIONS]
+        o = [ph[c]["ocul_avant"] if c in ph else np.nan for c in CONDITIONS]
+        trois = len(ph) == 3
+        rap = a[1] / a[0] if trois else np.nan
+        am = CONDITIONS.index(max(ph, key=lambda c: ph[c]["alpha_abs"])) + 1 if trois else "-"
+        om = CONDITIONS.index(max(ph, key=lambda c: ph[c]["ocul_avant"])) + 1 if trois else "-"
+
+        def f(v, d):
+            return "-" if np.isnan(v) else f"{v:.{d}f}"
+
+        cases = [f(a[0], 2), f(a[1], 2), f(a[2], 2), "x" + f(rap, 2) if trois else "-", f(o[0], 1), f(o[1], 1), f(o[2], 1),
+                 f"{am}e" if trois else "-", f"{om}e" if trois else "-"]
+        print("  " + f"{nom_s:<9s}" + "".join(f"{t:>11s}" for t in cases))
+        if trois:
+            rapports.append(rap)
+            ordre_a.append(am)
+            ordre_o.append(om)
+    if rapports:
+        r = np.array(rapports)
+        print(f"\n  alpha du 2e run > alpha du 1er run : {int((r > 1).sum())}/{len(r)} sessions (médiane x{np.median(r):.2f})")
+        print(f"  run au plus fort alpha arrière     : 1er {ordre_a.count(1)}, 2e {ordre_a.count(2)}, 3e {ordre_a.count(3)}")
+        print(f"  run à la plus forte énergie oculaire : 1er {ordre_o.count(1)}, 2e {ordre_o.count(2)}, "
+              f"3e {ordre_o.count(3)}  (sessions à 3 runs de repos : {len(r)})")
 
 
 # ---------------------------------------------------------------- repos : décisions et blocs
@@ -154,6 +207,22 @@ def alpha_posterieur(x, sf):
     return float(p[:, (f >= 8) & (f <= 13)].mean())
 
 
+def physio_run(X, sf):
+    """Empreinte physiologique d'un run de repos (signal brut des .mat, sans notre filtre) :
+    alpha arrière (absolu et relatif), énergie oculaire 1-10 Hz sur les canaux avant et sur les 3 canaux EOG."""
+    eeg = X[:, :22].T * 1.0
+    f, p = welch(eeg[POSTERIEURS], fs=sf, nperseg=int(4 * sf), axis=-1)
+    alpha, large = (f >= 8) & (f <= 13), (f >= 1) & (f <= 40)
+    sos = butter(4, BANDE_OCULAIRE, btype="bandpass", fs=sf, output="sos")
+
+    def rms(z):
+        return float(np.sqrt(np.mean(sosfiltfilt(sos, z, axis=-1) ** 2)))
+
+    return {"duree": X.shape[0] / sf, "std_eeg": float(np.std(eeg)), "alpha_abs": alpha_posterieur(eeg, sf),
+            "alpha_rel": float(100 * np.mean(p[:, alpha].sum(axis=1) / p[:, large].sum(axis=1))),
+            "ocul_avant": rms(eeg[FRONTAUX]), "ocul_eog": rms(X[:, 22:25].T * 1.0) if X.shape[1] >= 25 else np.nan}
+
+
 def lire_repos(runs, repos):
     sortie = {}
     for cond, i in repos.items():
@@ -162,8 +231,19 @@ def lire_repos(runs, repos):
             raise ValueError(f"Run de repos {cond} : {x.shape[0]} canaux ou valeurs manquantes")
         sf = runs[i]["fs"]
         u, brut = decisions_brutes(filtrer(x, sf, True), sf)
-        sortie[cond] = {"u": u, "brut": brut, "duree": x.shape[1] / sf, "alpha": alpha_posterieur(x, sf)}
+        ph = physio_run(runs[i]["X"], sf)
+        sortie[cond] = {"u": u, "brut": brut, "duree": x.shape[1] / sf, "alpha": ph["alpha_abs"], "physio": ph}
     return sortie
+
+
+def empreinte_session(rep):
+    """Verdicts physiologiques d'une session (noms nominaux) : alpha fermés/ouverts ; run le plus oculaire = mouvements ?"""
+    berger = (rep["fermes"]["alpha"] / rep["ouverts"]["alpha"]) if {"ouverts", "fermes"} <= set(rep) else np.nan
+    if len(rep) == 3:
+        ocul_max3 = float(max(rep, key=lambda k: rep[k]["physio"]["ocul_avant"]) == "mouvements")
+    else:
+        ocul_max3 = np.nan
+    return berger, ocul_max3
 
 
 def blocs(u):
@@ -293,8 +373,9 @@ def evaluer(sujet, seuils, ref10, res9):
         c["ecart_methode"] = float(np.abs(brut0[pos] - f["brut"][ici]).max())
         rep = lire_repos(mats[s], struct) if struct else {}
         repos.append(rep)
-        c["duree_ok"] = all(abs(d["duree"] - DUREES_S[k]) <= TOL_DUREE_S for k, d in rep.items())
-        c["berger"] = (rep["fermes"]["alpha"] / rep["ouverts"]["alpha"]) if {"ouverts", "fermes"} <= set(rep) else np.nan
+        c["durees"] = [d["duree"] for d in rep.values()]
+        c["berger"], c["ocul_max3"] = empreinte_session(rep)
+        c["physio"] = {k: d["physio"] for k, d in rep.items()}
         info.append(c)
 
     lignes, a_sauver = [], {}
@@ -376,6 +457,13 @@ def evaluer(sujet, seuils, ref10, res9):
                 for mesure, v in (("acceptation_repos", acc), ("juste", juste), ("seuil", s),
                                   ("acceptation_pl", acc_pl)):
                     noter(f"C{budget}", mesure, v)
+
+    # empreinte physiologique de chaque run de repos (une ligne par session ; sens = T ou E) : sert à confirmer les noms
+    for s, c in enumerate(info):
+        for cond, ph in c["physio"].items():
+            for mesure, v in ph.items():
+                lignes.append({"sujet": sujet, "sens": "T" if s == 0 else "E", "config": "physio",
+                               "condition": cond, "mesure": mesure, "valeur": float(v)})
     return lignes, controle, a_sauver
 
 
@@ -428,19 +516,37 @@ def rapport(df, controles, res9, ref10):
     print(f"  Structure des .mat : {n_sess} sessions ; 6 runs d'essais partout : {six} ; repos = 3 runs : {n3}, "
           f"1 run : {n1}, aucun : {n0}, imprévu : {imprevu} [imprévu = 0] {ok(imprevu == 0 and six)}")
     cond_dispo = {c: sum(c in x["struct"] for x in sess if x["struct"]) for c in CONDITIONS}
-    print("  Sessions avec repos : " + ", ".join(f"{NOMS_COND[c]} {n}/{n_sess}" for c, n in cond_dispo.items()))
+    print("  Sessions avec repos (noms nominaux) : " + ", ".join(f"{NOMS_COND[c]} {n}/{n_sess}" for c, n in cond_dispo.items()))
     pire = max(c["ecart_moabb"] for c in sess)
     print(f"  Signal .mat = signal MOABB (filtre causal), écart relatif maximal : {pire:.1e} [< 1e-6] {ok(pire < 1e-6)}")
-    print(f"  Durées des runs de repos (120 / 60 / 60 s, tolérance {TOL_DUREE_S:.0f} s) : "
-          f"{sum(c['duree_ok'] for c in sess)}/{n_sess} sessions {ok(all(c['duree_ok'] for c in sess))}")
+    durees = [d for c in sess for d in c["durees"]]
+    if durees:
+        print(f"  Durées des runs de repos : {min(durees):.0f} à {max(durees):.0f} s "
+              f"(information ; ce qui compte est le nombre de blocs, plus bas)")
+    # noms des conditions : empreinte physiologique (alpha arrière fermés/ouverts ; run le plus oculaire = mouvements)
     b = np.array([c["berger"] for c in sess], float)
     b = b[~np.isnan(b)]
+    o3 = np.array([c["ocul_max3"] for c in sess], float)
+    o3 = o3[~np.isnan(o3)]
+    part_b = 100 * np.mean(b > 1) if len(b) else np.nan
+    part_o = 100 * np.mean(o3 > 0) if len(o3) else np.nan
     if len(b):
-        part = 100 * np.mean(b > 1)
-        print(f"  Alpha à l'arrière de la tête, fermés > ouverts : {int((b > 1).sum())}/{len(b)} sessions "
-              f"({part:.0f} %, médiane x{np.median(b):.1f}) [>= {SEUIL_BERGER:.0f} %] {ok(part >= SEUIL_BERGER)}")
+        print(f"  Noms des conditions : alpha arrière, 2e run > 1er run : {int((b > 1).sum())}/{len(b)} sessions "
+              f"({part_b:.0f} %, médiane x{np.median(b):.2f}) [>= {SEUIL_ETIQUETTES:.0f} %] "
+              f"{'confirmé' if part_b >= SEUIL_ETIQUETTES else 'NON CONFIRMÉ'}")
+    if len(o3):
+        print(f"  Noms des conditions : énergie oculaire maximale dans le 3e run : {int((o3 > 0).sum())}/{len(o3)} sessions "
+              f"({part_o:.0f} %) [>= {SEUIL_ETIQUETTES:.0f} %] {'confirmé' if part_o >= SEUIL_ETIQUETTES else 'NON CONFIRMÉ'}")
+    etiq_ok = bool(len(b) and len(o3) and part_b >= SEUIL_ETIQUETTES and part_o >= SEUIL_ETIQUETTES)
+    if etiq_ok:
+        print("  -> NOMS CONFIRMÉS : les colonnes par condition portent leur nom")
     else:
-        print("  Alpha fermés > ouverts : NON VÉRIFIÉ (pas de session avec les deux runs)")
+        print("  -> NOMS NON CONFIRMÉS : les colonnes par condition portent un nom provisoire (« ? ») ; les verdicts "
+              "Q1 à Q3 utilisent le repos groupé et n'en dépendent pas ; les noms se fixent avec --inventaire")
+
+    def nom(c):
+        return NOMS_COND[c] + ("" if etiq_ok else " ?")
+
     em = max(c["ecart_methode"] for c in sess)
     print(f"  Décisions du repos = méthode du flux (même code sur un run d'essais) : {em:.1e} [< 1e-9] {ok(em < 1e-9)}")
     e0 = [c["ecart_d0"] for c in controles if not np.isnan(c["ecart_d0"])]
@@ -470,7 +576,7 @@ def rapport(df, controles, res9, ref10):
           f"[>= {MIN_FLUX}] {ok(min(n_ref) >= MIN_FLUX)}")
 
     cols = ["tout"] + list(CONDITIONS)
-    titres = ["tout le repos"] + [NOMS_COND[c] for c in CONDITIONS]
+    titres = ["tout le repos"] + [nom(c) for c in CONDITIONS]
     print("\n=== 1. VRAI REPOS ET SEUILS D0 DU BANC 10 : acceptation à tort (%, moyenne des sujets) ===\n")
     lignes = [("seuil réglé sur pieds", "S_pieds"), ("seuil réglé sur langue", "S_langue")]
     t = pd.DataFrame({tt: [moy(c, "acceptation_repos", k) for _, c in lignes] for k, tt in zip(cols, titres)},
@@ -479,7 +585,7 @@ def rapport(df, controles, res9, ref10):
     t["pour mémoire : classe réglée"] = [reglee_alignee("S_pieds").mean(), reglee_alignee("S_langue").mean(), np.nan]
     t.loc["moyenne des deux seuils", "pour mémoire : classe réglée"] = t["pour mémoire : classe réglée"].iloc[:2].mean()
     print(t.round(1).to_string())
-    print("  n sujets : " + ", ".join(f"{NOMS_COND[c]} {len(ps('S_pieds', 'acceptation_repos', c))}" for c in CONDITIONS))
+    print("  n sujets : " + ", ".join(f"{nom(c)} {len(ps('S_pieds', 'acceptation_repos', c))}" for c in CONDITIONS))
     print("  « classe réglée » : acceptation de la pensée sur laquelle le seuil a été réglé (banc 10 : 17,0 % en moyenne)")
 
     print("\n=== 2. FLUX LIBRE, seuil L0 du banc 9 : fausses commandes par minute de vrai repos ===\n")
@@ -519,15 +625,18 @@ def rapport(df, controles, res9, ref10):
                       "accept. pieds+langue (S_repos) %": ps("S_repos", "acceptation"),
                       "accept. repos, seuils banc 10 %": pl}).T
     for c in CONDITIONS:
-        t.loc[f"accept. {NOMS_COND[c]} (S_repos) %"] = ps("S_repos", "acceptation_repos", c)
+        t.loc[f"accept. {nom(c)} (S_repos) %"] = ps("S_repos", "acceptation_repos", c)
     t.columns = [f"S{s}" for s in t.columns]
     print(t.round(1).to_string())
 
     print("\n=== VERDICTS (critères figés) ===")
     if not complet or not couverture:
         print("  (essai partiel ou couverture incomplète : verdicts donnés pour information seulement)")
+    if not etiq_ok:
+        print("  (noms des conditions non confirmés : « pire cas » désigne un run, son nom est provisoire ; "
+              "les moyennes groupées ne dépendent pas des noms)")
     q1 = pl.mean()
-    pire = max(((moy(c, "acceptation_repos", k), NOMS_COND[k]) for c in ("S_pieds", "S_langue") for k in CONDITIONS
+    pire = max(((moy(c, "acceptation_repos", k), nom(k)) for c in ("S_pieds", "S_langue") for k in CONDITIONS
                 if not np.isnan(moy(c, "acceptation_repos", k))), default=(np.nan, "-"))
     if np.isnan(q1):
         print("  Q1 : non évaluable (pas de repos dans la session testée)")
@@ -544,7 +653,7 @@ def rapport(df, controles, res9, ref10):
     if np.isnan(juste):
         print("  Q2 : non évaluable (repos absent de la session d'entraînement ou testée)")
         return
-    pire2 = max(((moy("S_repos", "acceptation_repos", k), NOMS_COND[k]) for k in CONDITIONS
+    pire2 = max(((moy("S_repos", "acceptation_repos", k), nom(k)) for k in CONDITIONS
                  if not np.isnan(moy("S_repos", "acceptation_repos", k))), default=(np.nan, "-"))
     if acc > LIMITE_ACCEPT:
         niveau = f"insuffisant (acceptation repos au-dessus de {LIMITE_ACCEPT:.0f} %)"

@@ -11,6 +11,10 @@ Agnostique au nombre de canaux (aucune brique ne suppose 22 canaux : seules les 
 la fréquence d'échantillonnage (la fréquence propre à chaque run, `run["sf"]`, est lue dans la session ; la fréquence
 CIBLE du rééchantillonnage est `cfg.fs_cible`, 128 Hz par défaut). Les noms de classes sont des réglages.
 
+Jeux à 2 classes SANS pensée à refuser (BCI IV jeu 1) : `pieds_langue=()`. `preparer_session` ne réclame alors plus d'essais
+pieds/langue (tableaux vides) et le détecteur « riche » apprend « rien » = repos seul. Aucun effet quand `pieds_langue` est
+non vide : la parité avec les archives est inchangée (contrôlé par `verifier_bench_utils --autotest`).
+
 Contrat de session `ses` (celui que produit `charger_continu` du banc 7, à produire aussi pour un autre jeu) :
     ses["runs"]   liste de dicts {"sf": fréquence (Hz), "debut_s": début du run (s, cumulatif), "causal": (canaux, échantillons),
                   "non_causal": idem (non utilisé ici)} ; "causal" = signal filtré avec un filtre causal
@@ -75,7 +79,7 @@ class Reglages:
     cible_flux: float = 1.0                # fausses/min visées pour le seuil de flux libre (banc 12 : CIBLE_FLUX)
     # classes (noms des classes dans ses["classe"])
     gauche_droite: tuple = ("left_hand", "right_hand")   # (classe 0, classe 1) du côté (banc 7 : GAUCHE_DROITE)
-    pieds_langue: tuple = ("feet", "tongue")              # pensées à refuser (banc 7 : PIEDS_LANGUE)
+    pieds_langue: tuple = ("feet", "tongue")              # pensées à refuser (banc 7 : PIEDS_LANGUE) ; () = jeu SANS distraction (BCI IV jeu 1)
 
     @property
     def traine_s(self):
@@ -185,6 +189,11 @@ def detecteur(c, y):
 
 
 # ---------------------------------------------------------------- préparation d'une session
+def covariances_vides(covs):
+    """Zéro covariance, de la même taille que celles de `covs` : jeu SANS pensée à refuser (`pieds_langue` vide)."""
+    return np.zeros((0, *covs.shape[1:]))
+
+
 def preparer_session(ses, cfg=REGLAGES):
     """Ce que les bancs 8 à 12 lisent dans `preparer` (banc 7), SANS la comparaison au chargeur officiel de 2a.
 
@@ -196,17 +205,17 @@ def preparer_session(ses, cfg=REGLAGES):
         raise ValueError(f"{len(gd)} essais {cfg.gauche_droite}, il en faut plus de {cfg.n_calib} (amorçage non noté)")
     pl = np.flatnonzero(np.isin(ses["classe"], cfg.pieds_langue))
     pl = pl[ses["t_s"][pl] > ses["t_s"][gd[cfg.n_calib]]]
-    if not len(pl):
+    if not len(pl) and len(cfg.pieds_langue):
         raise ValueError(f"Aucun essai {cfg.pieds_langue} après le {cfg.n_calib + 1}e essai {cfg.gauche_droite}")
     covs_f, fins_f = cov_flux(ses, cfg)
     return {
         "y": ses["classe"][gd],
         "t": {t: cov_essais(ses, gd, t, cfg=cfg) for t in cfg.instants},
-        "pl": cov_essais(ses, pl, cfg.t_ref, cfg=cfg),
+        "pl": cov_essais(ses, pl, cfg.t_ref, cfg=cfg) if len(pl) else covariances_vides(covs_f),
         "flux": covs_f,
         "ref_tout": compute_reference_matrix(covs_f),  # pour la session d'entraînement (hors ligne)
         "refs_gd": references_flux(covs_f, fins_f, ses["t_s"][gd[cfg.n_calib:]], cfg),
-        "refs_pl": references_flux(covs_f, fins_f, ses["t_s"][pl], cfg),
+        "refs_pl": references_flux(covs_f, fins_f, ses["t_s"][pl], cfg) if len(pl) else covariances_vides(covs_f),
     }
 
 
@@ -271,11 +280,12 @@ def donnees_detecteurs(prep, ses, flux, zone, cfg=REGLAGES):
             np.concatenate([runs_gd, runs_gd]))
 
     pl = np.flatnonzero(np.isin(ses["classe"], cfg.pieds_langue))
-    rien = np.concatenate([
-        apply_euclidean_alignment(flux["brut"][zone == "repos"], ref),
-        apply_euclidean_alignment(cov_essais(ses, pl, cfg.t_ref, cfg=cfg), ref),
-    ])
-    runs_rien = np.concatenate([flux["run"][zone == "repos"], ses["run"][pl]])
+    rien = [apply_euclidean_alignment(flux["brut"][zone == "repos"], ref)]
+    runs_rien = [flux["run"][zone == "repos"]]
+    if len(pl):  # jeu sans pieds/langue (BCI IV jeu 1) : « rien » = repos seul
+        rien.append(apply_euclidean_alignment(cov_essais(ses, pl, cfg.t_ref, cfg=cfg), ref))
+        runs_rien.append(ses["run"][pl])
+    rien, runs_rien = np.concatenate(rien), np.concatenate(runs_rien)
     riche = (np.concatenate([rien, actif]), np.repeat([0, 1], [len(rien), len(actif)]),
              np.concatenate([runs_rien, runs_gd]))
     return {"base": base, "riche": riche}, actif

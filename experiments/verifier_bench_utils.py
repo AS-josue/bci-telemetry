@@ -12,6 +12,9 @@ Chaque nombre produit doit être identique à moins de 1e-9. Aucun banc archivé
                                                                # fichiers déjà produits (flux10/11/12, CSV des bancs 8 à 12)
 Sorties : affichage seul (rien n'est écrit). Renvoyer l'affichage complet.
 
+`--autotest` contrôle aussi les jeux à 2 classes sans pieds/langue (`pieds_langue=()`, BCI IV jeu 1) : tout ce qui ne dépend
+que des classes de l'utilisateur doit rester identique à la session à 4 classes.
+
 Section 0 = tout `OK` (`ÉCHEC` ou `NON VÉRIFIÉ` : la parité n'est pas prouvée, ne brancher aucun banc dessus).
 """
 import argparse
@@ -373,6 +376,56 @@ def defauts_egaux_aux_constantes():
 
 
 # ---------------------------------------------------------------- AUTOTEST
+def controle_deux_classes(rng):
+    """Jeu à 2 classes SANS pensée à refuser (BCI IV jeu 1 : `pieds_langue` vide).
+
+    Principe : on prend une session simulée à 4 classes et on en retire les essais pieds/langue ; le signal, lui, ne
+    change pas. Tout ce qui ne dépend que des classes de l'utilisateur (covariances des essais, flux, références,
+    détecteur « base », ses scores) doit alors être IDENTIQUE (écart 0) entre la session complète avec les réglages 2a et
+    la session réduite avec `pieds_langue=()`. Contrôle aussi : le détecteur « riche » (repos seul) et la chaîne de
+    seuil se calculent sans erreur, et le jeu à 4 classes SANS essais pieds/langue lève toujours son erreur explicite.
+    """
+    import dataclasses
+    cfg2 = dataclasses.replace(REGLAGES, pieds_langue=())
+    ses4 = fabriquer_sessions(rng, 8, 100.0)[0]
+    garde = np.isin(ses4["classe"], REGLAGES.gauche_droite)
+    ses2 = {**ses4, **{k: ses4[k][garde] for k in ("run", "ech", "t_s", "classe")}}
+
+    prep4, prep2 = bu.preparer_session(ses4), bu.preparer_session(ses2, cfg2)
+    ecarts = [ecart(prep4["y"], prep2["y"]), ecart(prep4["flux"], prep2["flux"]), ecart(prep4["ref_tout"], prep2["ref_tout"]),
+              ecart(prep4["refs_gd"], prep2["refs_gd"])] + [ecart(prep4["t"][t], prep2["t"][t]) for t in prep4["t"]]
+    vides = prep2["pl"].shape == (0, 8, 8) and prep2["refs_pl"].shape == (0, 8, 8)
+
+    f4 = bu.flux_decisions(ses4, prep4["flux"], bu.cov_flux(ses4)[1])
+    f2 = bu.flux_decisions(ses2, prep2["flux"], bu.cov_flux(ses2, cfg2)[1], cfg2)
+    z4, _ = bu.situer(f4, ses4)
+    z2, _ = bu.situer(f2, ses2, cfg2)
+    d4, _ = bu.donnees_detecteurs(prep4, ses4, f4, z4)
+    d2, _ = bu.donnees_detecteurs(prep2, ses2, f2, z2, cfg2)
+    ecarts += [ecart(f4["cov"], f2["cov"]), ecart(d4["base"][0], d2["base"][0]), ecart(d4["base"][1], d2["base"][1])]
+    p4 = bu.scores_hors_pli(d4["base"], f4)
+    p2 = bu.scores_hors_pli(d2["base"], f2)
+    ecarts.append(ecart(p4, p2))
+
+    riche_c, riche_y, riche_runs = d2["riche"]
+    n_repos = int((z2 == "repos").sum())
+    riche_ok = len(riche_y) == n_repos + len(d2["base"][1]) // 2 and set(np.unique(riche_y)) == {0, 1}
+    p_riche = bu.scores_hors_pli(d2["riche"], f2)
+    periode, _, _ = bu.periode_notee(f2, ses2, cfg2)
+    seuil = bu.choisir_seuil(bu.lisser(bu.scores_hors_pli(d2["riche"], f2), f2["run"], 1), f2, z2, periode, cfg2)
+    tirs, comptable = bu.declencher(bu.lisser(p_riche, f2["run"], 1), seuil, f2["run"], f2["u"], z2, cfg2)
+    chaine_ok = bool(np.isfinite(p_riche).all() and np.isfinite(seuil) and tirs.shape == z2.shape
+                     and np.isfinite(bu.fausses_par_minute(tirs, comptable, z2, periode, cfg2)))
+
+    sans_pl = {**ses4, **{k: ses4[k][garde] for k in ("run", "ech", "t_s", "classe")}}
+    try:
+        bu.preparer_session(sans_pl)           # réglages 2a + aucun essai pieds/langue : doit toujours échouer
+        erreur_gardee = False
+    except ValueError as e:
+        erreur_gardee = "Aucun essai" in str(e)
+    return max(ecarts), vides, riche_ok, chaine_ok, erreur_gardee, len(ecarts)
+
+
 def autotest():
     t_debut = time.time()
     ok_global = True
@@ -452,6 +505,14 @@ def autotest():
     print(f"  Autre configuration (8 canaux, 1000 Hz -> {cfg.fs_cible} Hz, classes renommées) : covariances 8x8 {ok(bon_cov)} ; "
           f"valeurs finies ({len(cles_utiles)} sorties) {ok(finis)} ; filtre et décisions causaux (écart {futur:.0e} [< 1e-8]) "
           f"{ok(futur < 1e-8)} ; mesures 10b par classe renommée {ok(cle_classes)}   ({time.time() - t0:.0f} s)")
+
+    t0 = time.time()
+    e2, vides, riche_ok, chaine_ok, erreur_gardee, n2 = controle_deux_classes(np.random.default_rng(5))
+    ok_global &= e2 < TOL and vides and riche_ok and chaine_ok and erreur_gardee
+    print(f"  Jeu à 2 classes, sans pieds/langue (BCI IV jeu 1) : {n2} grandeurs identiques à la session à 4 classes, écart max "
+          f"{e2:.1e} [< {TOL:.0e}] {ok(e2 < TOL)} ; tableaux pieds/langue vides {ok(vides)} ; détecteur « riche » = repos seul "
+          f"{ok(riche_ok)} ; seuil et commandes calculables {ok(chaine_ok)} ; erreur conservée si 2a n'a aucun essai pieds/langue "
+          f"{ok(erreur_gardee)}   ({time.time() - t0:.0f} s)")
 
     print(f"\nDurée totale : {(time.time() - t_debut) / 60:.1f} min")
     print("AUTOTEST OK" if ok_global else "AUTOTEST ÉCHEC : ne pas brancher bench_utils")

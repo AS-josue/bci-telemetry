@@ -16,3 +16,5 @@ __pycache__/
 
 # Flux intermediaires pseudo-online (locaux uniquement)
 results/**/*.npz
+
+results/cache_bci_iv_1/
